@@ -141,6 +141,8 @@ Proof-of-concept video demonstrations of agentic AI agent engineering, built wit
 
 **Author and Developer:** Jon A. Barrett
 
+**👇 Click the image below to explore the interactive PDF workbook.**
+
 <a href="https://barrettrestore.wixsite.com/jonwebsite/3-2-1-method-workbook">
 <img width="640" height="370" alt="image" src="https://github.com/user-attachments/assets/cf81a158-2f5f-4e93-a65d-e41f8a723824" />
 </a>
