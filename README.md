@@ -194,10 +194,12 @@ This project is a commercially available educational product. The public video d
 
 Designed and implemented a native real-time speech-to-speech AI agent prototype using Gemini Live API, Claude-assisted development, WebSocket communication, Node.js serverless functions, browser audio processing, API authentication, context engineering, and session resource governance.
 
-### AX/UX Application Screenshot
+<h3 align="center">Click the Image Below 👇 to Experience My Live Agentic AI Agents with Voice and Chat Capabilities </h3>
 
 <p align="center">
+  <a href="https://barrettrestore.wixsite.com/jonwebsite">
   <img src="./Netlify%20POC%20Speech%20to%20Speech%20image%20121226.jpg" width="850" alt="Native Real-Time Speech-to-Speech AI Agent Netlify Proof of Concept">
+</a>
 </p>
 
 ### Technology Stack
