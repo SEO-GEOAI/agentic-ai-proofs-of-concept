@@ -259,7 +259,66 @@ Proprietary source code, system instructions, API credentials, and private deplo
 **Copyright © 2026 Jon A. Barrett. All rights reserved.**
 
 ---
-## Connect 🤝
+
+## Gemini Workspace Agent — Google Apps Script Proof of Concept
+
+### Project Overview
+
+Designed and implemented a Gemini-powered AI agent prototype directly within Google Docs using Google Apps Script, client-side JavaScript, asynchronous server-side execution, Gemini Flash REST API integration, structured JSON payloads, and native DocumentApp API automation.
+
+The application features a custom Gemini Brand Assistant sidebar that captures user instructions, generates content, and dynamically appends AI-generated content to the active Google Docs document.
+
+<h3 align="center">Click the Image Below 👇 to Explore More of My Agentic AI Engineering Projects</h3>
+
+<a href="https://barrettrestore.wixsite.com/jonwebsite"><img width="1908" height="1068" alt="image" src="https://github.com/user-attachments/assets/188a31b9-53db-4aa5-9e02-08f877f30e17" /></a>
+
+### Technology Stack
+
+- Google Workspace
+- Google Docs
+- Google Apps Script
+- Gemini Flash REST API
+- JavaScript
+- HTML
+- JSON
+- Google DocumentApp API
+
+### Engineering Workflow and Technical Components
+
+- Agentic AI application development
+- Context engineering and prompt engineering
+- Gemini REST API integration
+- Asynchronous client-server communication
+- Structured JSON request and response handling
+- Google Workspace application integration
+- Automated document content generation
+- Dynamic content insertion within Google Docs
+- Custom sidebar interface development
+- Agent Experience (AX) and User Experience (UX) design
+
+### Business Applications
+
+- Enterprise content workflow automation
+- Brand and marketing content generation
+- Business document development
+- Internal communications
+- Strategic planning documentation
+- AI-assisted productivity workflows
+
+### Project Status
+
+Implemented proof-of-concept prototype demonstrating
+Gemini-powered content generation and document automation
+within Google Workspace.
+
+Proprietary source code, system instructions, API credentials,
+and private project access are intentionally withheld.
+
+**Copyright © 2026 Jon A. Barrett. All rights reserved.**
+
+---
+
+## Connect With Me 🤝
 
 Inquire about my agentic AI agent engineering and Claude Code, Claude Design, and Claude AI video workflow with LinkedIn messaging. 💻🎨🎥
 
