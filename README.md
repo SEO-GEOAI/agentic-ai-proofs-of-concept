@@ -6,23 +6,13 @@ Proofs of concept demonstrating hands-on agentic AI agent engineering, full-stac
 
 ### JB Tech Shop — Real-Time Voice Agentic AI Agent
 
-**Full-Stack AI Software Engineering | Conversational AI | Prompt Engineering | Context Engineering | Human-in-the-Loop (HITL)**
+**Full-Stack AI Software Engineering | Conversational AI | Prompt Engineering | Context Engineering | UX Design | Human-in-the-Loop (HITL)**
 
 **Developed by:** Jon A. Barrett
 
 **Development Environment:** Claude Code, Microsoft PowerShell, Windows, and Google Chrome
 
 **Project Status:** Functional, locally tested proof of concept — December 2026
-
-#### Project Overview
-
-Engineered a full-stack conversational voice agentic AI agent for JB Tech Shop, a fictional e-commerce retailer, to demonstrate how agentic AI engineering, conversational AI, real-time voice integration, prompt engineering, context engineering, database-grounded tool execution, cybersecurity, and Human-in-the-Loop (HITL) workflows can support customer service operations.
-
-The agentic AI agent was designed to assist customers with order inquiries, customer verification, product returns, return eligibility, simulated refund requests, and automatic human specialist escalation.
-
-The application incorporates a React and TypeScript frontend, Node.js backend, SQLite database, browser-based speech recognition and speech synthesis, seven server-side tools, and an implemented WebRTC integration architecture for the OpenAI Realtime API.
-
-The browser voice demonstration was successfully tested using spoken customer inquiries and audible agent responses, with zero additional API or hosting expenses.
 
 <p align="center">
   <a href="https://barrettrestore.wixsite.com/jonwebsite">
@@ -43,6 +33,15 @@ The browser voice demonstration was successfully tested using spoken customer in
   </a>
 </p>
 
+#### Project Overview
+
+Engineered a full-stack conversational voice agentic AI agent for JB Tech Shop, a fictional e-commerce retailer, to demonstrate how agentic AI engineering, conversational AI, real-time voice integration, prompt engineering, context engineering, database-grounded tool execution, cybersecurity, and Human-in-the-Loop (HITL) workflows can support customer service operations.
+
+The agentic AI agent was designed to assist customers with order inquiries, customer verification, product returns, return eligibility, simulated refund requests, and automatic human specialist escalation.
+
+The application incorporates a React and TypeScript frontend, Node.js backend, SQLite database, browser-based speech recognition and speech synthesis, seven server-side tools, and an implemented WebRTC integration architecture for the OpenAI Realtime API.
+
+The browser voice demonstration was successfully tested using spoken customer inquiries and audible agent responses, with zero additional API or hosting expenses.
 
 #### Technology Stack and Engineering Competencies
 
@@ -54,7 +53,7 @@ The browser voice demonstration was successfully tested using spoken customer in
 - **Applied AI and Machine Learning Evaluation:** Speech recognition, speech synthesis, inference-time evaluation, factual grounding, and response accuracy testing.
 - **Cybersecurity and AI Governance:** Customer verification, code-enforced guardrails, session resource governance, duplicate-action prevention, and Human-in-the-Loop (HITL) escalation.
 - **Software Testing and Quality Assurance:** Automated testing, browser testing, mock testing, scenario-based evaluations, dependency vulnerability auditing, and manual field testing.
-- **Agent Experience (AX) and User Experience (UX):** Interactive voice interface, conversation transcripts, performance dashboards, latency monitoring, and session cost monitoring.
+- **Agent Experience (AX) and User Experience (UX) Design:** Interactive voice interface, conversation transcripts, performance dashboards, latency monitoring, and session cost monitoring.
 - **Software Engineering and Reverse Engineering:** Application behavior analysis, workflow decomposition, root cause analysis, debugging, iterative refinement, and functional validation.
 
 #### Agentic AI Agent Architecture and Operating Modes
