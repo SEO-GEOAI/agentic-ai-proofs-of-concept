@@ -1,6 +1,218 @@
 # Jon Barrett: Agentic AI Agent Engineering Proofs of Concept
 
-Proof-of-concept video demonstrations of agentic AI agent engineering, built with a human-in-the-loop (HITL) approach to context engineering, evaluations, and benchmarking.
+Proofs of concept demonstrating hands-on agentic AI agent engineering, full-stack AI software development, conversational AI, real-time voice AI integration, applied machine learning, prompt engineering, context engineering, cybersecurity, and human-in-the-loop (HITL) workflows, supported by documented testing, evaluations, audits, and benchmarking.
+
+## Featured Agentic AI Engineering Proof of Concept
+
+### JB Tech Shop — Real-Time Voice Agentic AI Agent
+
+**Full-Stack AI Software Engineering | Conversational AI | Prompt Engineering | Context Engineering | Human-in-the-Loop (HITL)**
+
+**Developed by:** Jon A. Barrett
+
+**Development Environment:** Claude Code, Microsoft PowerShell, Windows, and Google Chrome
+
+**Project Status:** Functional, locally tested proof of concept — December 2026
+
+#### Project Overview
+
+Engineered a full-stack conversational voice agentic AI agent for JB Tech Shop, a fictional e-commerce retailer, to demonstrate how agentic AI engineering, conversational AI, real-time voice integration, prompt engineering, context engineering, database-grounded tool execution, cybersecurity, and Human-in-the-Loop (HITL) workflows can support customer service operations.
+
+The agentic AI agent was designed to assist customers with order inquiries, customer verification, product returns, return eligibility, simulated refund requests, and automatic human specialist escalation.
+
+The application incorporates a React and TypeScript frontend, Node.js backend, SQLite database, browser-based speech recognition and speech synthesis, seven server-side tools, and an implemented WebRTC integration architecture for the OpenAI Realtime API.
+
+The browser voice demonstration was successfully tested using spoken customer inquiries and audible agent responses, with zero additional API or hosting expenses.
+
+<p align="center">
+  <a href="https://barrettrestore.wixsite.com/jonwebsite">
+    <img width="1024" height="1536" alt="JB Tech Shop Voice Demo Interface" src="https://github.com/user-attachments/assets/5b0a2082-a526-405c-89a8-9f1fc9b73672" />
+  </a>
+</p>
+<p align="center">
+  <strong>JB Tech Shop – Functional Browser Voice AI Demonstration</strong><br>
+  Successful Human-in-the-Loop (HITL) escalation test.<br>
+  Response latency: 303 ms | Tool calls: 1/1 successful | Session cost: $0.00<br>
+  Engineered, designed, and tested by Jon A. Barrett.<br>
+  Copyright © 2026 Jon A. Barrett. All rights reserved.
+</p>
+
+<p align="center">
+  <a href="https://barrettrestore.wixsite.com/jonwebsite">
+    <strong>👉 Explore My Agentic AI Engineering Portfolio, Live AI Agents, and Additional Proofs of Concept</strong>
+  </a>
+</p>
+
+
+#### Technology Stack and Engineering Competencies
+
+- **AI Development:** Claude Code, agentic AI agent engineering, prompt engineering, context engineering, and LLM integration architecture.
+- **Frontend Development:** React, TypeScript, JavaScript, HTML, CSS, and Vite.
+- **Backend Development:** Node.js, SQLite, JSON Schema, and seven server-side tools.
+- **Voice AI Engineering:** Web Speech API, Speech-to-Text (STT), Text-to-Speech (TTS), WebRTC, and OpenAI Realtime API integration architecture.
+- **Development Environment:** Microsoft PowerShell, Command-Line Interface (CLI), npm, Windows, Google Chrome, and localhost testing.
+- **Applied AI and Machine Learning Evaluation:** Speech recognition, speech synthesis, inference-time evaluation, factual grounding, and response accuracy testing.
+- **Cybersecurity and AI Governance:** Customer verification, code-enforced guardrails, session resource governance, duplicate-action prevention, and Human-in-the-Loop (HITL) escalation.
+- **Software Testing and Quality Assurance:** Automated testing, browser testing, mock testing, scenario-based evaluations, dependency vulnerability auditing, and manual field testing.
+- **Agent Experience (AX) and User Experience (UX):** Interactive voice interface, conversation transcripts, performance dashboards, latency monitoring, and session cost monitoring.
+- **Software Engineering and Reverse Engineering:** Application behavior analysis, workflow decomposition, root cause analysis, debugging, iterative refinement, and functional validation.
+
+#### Agentic AI Agent Architecture and Operating Modes
+
+The application incorporates three operating modes to separate simulated customer service workflows, functional browser voice interactions, and native real-time speech-to-speech API integration.
+
+**1. Text Simulation Mode**
+
+- Database-grounded customer and order verification.
+- Product return eligibility and policy evaluation.
+- Simulated return and refund processing.
+- Code-enforced business rules and guardrails.
+- Human-in-the-Loop (HITL) escalation.
+
+**2. Browser Voice Demo — Successfully Tested**
+
+- Functional microphone input and browser-based speech recognition.
+- Speech-to-Text (STT) and Text-to-Speech (TTS).
+- Rule-based response processing and database-grounded tool execution.
+- Conversation transcript generation.
+- Response latency and tool execution monitoring.
+- Automatic simulated human specialist escalation.
+- Zero additional paid LLM API or hosting expenses.
+
+**3. Native Real-Time Speech-to-Speech Integration**
+
+- Implemented WebRTC integration architecture.
+- OpenAI Realtime API integration code.
+- Server-side tool execution architecture.
+- Session authentication and resource governance.
+- Native speech-to-speech integration designed for authorized API sessions.
+
+Browser voice functionality was successfully tested independently of the OpenAI Realtime API.
+
+#### Agentic AI Agent Workflow
+
+1. The customer initiates a voice or text-based conversation.
+2. The application captures and processes the customer inquiry.
+3. The agent identifies the applicable customer service workflow.
+4. The agent requests order and customer verification information.
+5. Server-side tools retrieve fictional customer and order records from the SQLite database.
+6. Code-enforced business rules evaluate return eligibility.
+7. The agent communicates applicable policies and available options.
+8. The customer confirms the requested action before simulated transaction execution.
+9. The application enforces duplicate-action prevention and other workflow safeguards.
+10. Unresolved customer inquiries are escalated to a simulated human specialist when applicable.
+11. The application displays conversation transcripts, tool execution results, response latency, and session cost information.
+
+#### Benchmarks, Evaluations, Audits, and Software Testing
+
+Applied automated testing, browser testing, mock testing, scenario-based evaluations, factual grounding checks, dependency security auditing, and manual voice field testing to evaluate application functionality, accuracy, reliability, and performance.
+
+| Evaluation Metric | Reported Result |
+| --- | --- |
+| Automated software tests | 37/37 passed (100%) |
+| Browser functionality checks | 17/17 passed (100%) |
+| Initial scenario-based evaluations | 21/22 passed (95.45%) |
+| Initial factual grounding checks | 38/38 passed (100%) |
+| Dependency vulnerability audit | 0 reported vulnerabilities |
+| Server-side tools | 7 |
+| Observed browser voice response latency | 191–343 milliseconds |
+| Additional hosting expenses | $0.00 |
+| Additional paid API expenses | $0.00 |
+
+Automated testing, browser checks, scenario-based evaluations, factual grounding checks, and dependency audit results were reported by Claude Code during development and have not been independently audited.
+
+#### Manual Voice Field Testing and Human-in-the-Loop (HITL) Evaluation
+
+Successfully conducted manual voice testing using Google Chrome, microphone input, browser-based speech recognition, and audible speech synthesis.
+
+Observed browser voice response latency measurements included:
+
+- 191 milliseconds.
+- 303 milliseconds.
+- 343 milliseconds.
+
+These measurements represent the application's reported elapsed time between speech recognition and the start of synthesized speech, not complete end-to-end native LLM speech-to-speech latency.
+
+**Featured Human-in-the-Loop (HITL) Field Test – Successful Human Specialist Escalation:**
+
+- Response latency: 303 milliseconds.
+- Total tool calls: 1.
+- Successful tool calls: 1.
+- Unsuccessful tool calls: 0.
+- Session cost: $0.00.
+- Simulated human specialist escalation ticket generated.
+
+The featured image above illustrates this successful conversational voice interaction and Human-in-the-Loop (HITL) escalation test.
+
+**Additional Human-in-the-Loop (HITL) Field Test – Customer Verification and Automatic Escalation:**
+
+- Response latency: 191 milliseconds.
+- Total tool calls: 3.
+- Successful tool calls: 1.
+- Unsuccessful tool calls: 2.
+- Session cost: $0.00.
+- Simulated human specialist escalation ticket generated.
+
+During manual voice testing, browser speech recognition incorrectly transcribed customer verification information. The application rejected mismatched verification information rather than disclosing customer order information.
+
+Following unsuccessful verification attempts, the application automatically generated a simulated human specialist escalation ticket.
+
+The field test demonstrated the importance of combining probabilistic speech recognition with deterministic customer verification, database-grounded tool execution, code-enforced guardrails, and Human-in-the-Loop (HITL) escalation.
+
+#### Cybersecurity, Guardrails, and AI Governance
+
+Implemented cybersecurity controls and evaluated application safeguards addressing:
+
+- Customer identity verification and exact-match database validation.
+- Prevention of unauthorized customer information disclosure.
+- Server-side business rule enforcement.
+- Prompt injection safeguards and out-of-scope inquiry handling.
+- Customer confirmation before simulated transaction execution.
+- Duplicate transaction prevention.
+- Automatic Human-in-the-Loop (HITL) escalation.
+- Session duration and resource governance.
+- Secure API integration architecture.
+- Dependency vulnerability auditing.
+- Separation of simulation and native API operating modes.
+
+#### Individual Developer Validation, Human-in-the-Loop (HITL) Testing, and Engineering Findings
+
+Personally conducted three successful manual conversational voice tests using three different customer prompts and a Human-in-the-Loop (HITL) evaluation methodology. Launched the application locally using Microsoft PowerShell and the Command-Line Interface (CLI) on Windows and tested conversational voice functionality through Google Chrome.
+
+Manual testing confirmed functional microphone input, speech recognition, audible agent responses, database-grounded tool execution, performance monitoring, customer verification safeguards, and simulated Human-in-the-Loop (HITL) escalation.
+
+Applied reverse engineering techniques to analyze application behavior, evaluate workflow execution, identify functional discrepancies, and refine software components through iterative testing and Human-in-the-Loop (HITL) feedback.
+
+**Engineering Findings and Future Enhancements:**
+
+- Customer verification safeguards successfully rejected incorrectly transcribed customer information during manual voice testing.
+- Spelled-name normalization and phonetic verification represent potential enhancements to speech recognition and customer verification workflows.
+- Initial scenario evaluations identified an opportunity to improve escalation for frustrated customers who do not explicitly request a human specialist.
+- The successfully tested browser voice architecture uses turn-based Speech-to-Text (STT) and Text-to-Speech (TTS) communication.
+- OpenAI Realtime API and WebRTC integration code was implemented separately from the completed browser voice testing.
+- Enterprise scalability, production load testing, live native API validation, and third-party cybersecurity audits represent potential future evaluation activities.
+
+#### Project Status and Intellectual Property Protection
+
+This project is a privately maintained, locally tested engineering proof of concept developed for professional portfolio demonstration, applied AI engineering, research, and evaluation.
+
+This repository provides project documentation, visual evidence, engineering methodologies, and reported evaluation results. Proprietary source code, private deployment configurations, authentication credentials, and API keys are not publicly distributed.
+
+All customer records, order information, financial transactions, and human specialist escalation tickets are fictional or simulated.
+
+**Proprietary Intellectual Property Notice**
+
+Copyright © 2026 Jon A. Barrett. All rights reserved.
+
+This repository is provided for professional portfolio review and informational purposes only. No open-source license or commercial-use permission is granted.
+
+Unauthorized reproduction, redistribution, modification, automated scraping for republication, or commercial exploitation of copyright-protected materials is prohibited, except as permitted by applicable law or applicable platform terms.
+
+Proprietary source code, system prompts, context engineering configurations, and private deployment environments are not publicly distributed.
+
+---
+
+
 
 ## 👇 Click on Any Image Below To Watch My Agentic AI Context Engineering YouTube Videos
 
