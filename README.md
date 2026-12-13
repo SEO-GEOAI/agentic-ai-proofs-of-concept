@@ -2,9 +2,7 @@
 
 Proofs of concept demonstrating hands-on agentic AI agent engineering, full-stack AI software development, conversational AI, real-time voice AI integration, applied machine learning, prompt engineering, context engineering, cybersecurity, and human-in-the-loop (HITL) workflows, supported by documented testing, evaluations, audits, and benchmarking.
 
-## Featured Agentic AI Engineering Proof of Concept
-
-### JB Tech Shop — Real-Time Voice Agentic AI Agent
+## JB Tech Shop — Real-Time Voice Agentic AI Agent
 
 **Full-Stack AI Software Engineering | Conversational AI | Prompt Engineering | Context Engineering | UX Design | Human-in-the-Loop (HITL)**
 
