@@ -211,6 +211,105 @@ Proprietary source code, system prompts, context engineering configurations, and
 
 
 
+## Agentic AI Software Engineering Proof of Concept — Agent Arena: Interactive 3D Game Development 🎮 🕹️ 🚀
+
+**Agentic AI Engineering | AI-Assisted Software Development | 3D Game Development | Autonomous Decision Logic | Software Development Lifecycle (SDLC) | UX/UI Design | Storyboarding | Human-in-the-Loop (HITL)**
+
+<img width="1968" height="1267" alt="Agent-Arena-Cropped-Comparison-copyright" src="https://github.com/user-attachments/assets/db9ffe1d-58bb-48e1-8a1c-de0537b89d2f" />
+
+
+<p align="center">
+  <a href="https://vimeo.com/1255394952">
+    <strong>👇 Click the Image Below to Watch the Agent Arena Interactive 3D Gameplay Demonstration (31 Seconds)</strong>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://vimeo.com/1255394952">
+    <img width="65%" alt="Agent Arena Interactive 3D Gameplay Video Demonstration by Jon A. Barrett" src="https://github.com/user-attachments/assets/1455cf9f-d37e-4cc6-b9d0-481ff45c5d9e" />
+  </a>
+</p>
+
+
+**Developed by:** Jon A. Barrett
+
+**Development Environment:** AI-assisted software development, Windows, and Google Chrome
+
+**Technology Stack:** HTML5, CSS3, JavaScript, Three.js, WebGL, and Web Audio API
+
+**Project Status:** Functional, interactive proof of concept — December 2026
+
+**Current Development Version:** Version 1.0 — Interactive 3D arcade gameplay, coordinated enemy formations, autonomous gameplay logic, and agentic AI software development lifecycle visualization.
+
+**Planned Development Version:** Version 2.0 — Independent enemy behavior, dynamic flight trajectories, formation breakaway algorithms, and enhanced gameplay mechanics.
+
+#### Project Overview
+
+Engineered Agent Arena as an interactive, browser-based 3D arcade application demonstrating agentic AI-assisted software development, autonomous decision logic, real-time 3D rendering, and Human-in-the-Loop (HITL) engineering workflows.
+
+The application integrates interactive gameplay with a scripted visualization of the agentic AI software development lifecycle, demonstrating planning, building, simulated testing, debugging, and deployment.
+
+#### Core Software Engineering Capabilities
+
+- Real-time 3D rendering and WebGL graphics acceleration.
+- Procedural 3D spacecraft and enemy modeling.
+- Dynamic perspective camera and viewport management.
+- Arcade-style Attract Mode featuring automated cinematic camera movement, dynamic 3D perspective transitions, and real-time environment rendering.
+- Autonomous gameplay and rule-based decision algorithms.
+- Collision detection, scoring, and progressive difficulty.
+- Physics-based particle effects and dynamic animations.
+- Real-time, event-driven audio generation using the Web Audio API, featuring projectile firing sounds, explosion effects, and synchronized audiovisual feedback for immersive gameplay.
+- Keyboard, mouse, and touchscreen interaction.
+- Responsive UX/UI design and application state management.
+- Interactive agentic AI software development lifecycle visualization.
+- Human-in-the-Loop (HITL) iterative development and refinement.
+
+#### Interactive Application Modes
+
+**Human-Controlled Gameplay:** Interactive 3D gameplay featuring coordinated enemy formations, progressive difficulty, dynamic audio, and real-time player controls.
+
+**Autonomous Agent Demonstration:** A scripted, real-time visualization of the software development lifecycle, incorporating autonomous gameplay, simulated testing, debugging, and the transition to human-controlled gameplay.
+
+#### Agentic AI Software Development Methodology
+
+- Human-directed concept development, requirements definition, and storyboarding.
+- AI-assisted software architecture, code generation, and application development.
+- Iterative UX/UI design, interactive gameplay evaluation, and functional refinement.
+- Human-in-the-Loop (HITL) oversight of software development and feature enhancements.
+- Incremental version development and planned regression testing.
+- Intellectual property protection and controlled deployment planning.
+
+#### Software Development Roadmap
+
+**Version 1.0 — Implemented**
+
+- Interactive 3D arcade environment.
+- Coordinated enemy formations and progressive gameplay difficulty.
+- Rule-based autonomous gameplay algorithms.
+- Interactive software development lifecycle visualization.
+
+**Version 2.0 — Planned Enhancements**
+
+- Independent enemy behavior and formation breakaway algorithms.
+- Dynamic flight trajectories and attack patterns.
+- Enhanced entity state management and collision detection.
+- Human-in-the-Loop (HITL) functional validation and regression testing.
+
+#### Project Status and Intellectual Property Protection
+
+Agent Arena is a privately maintained, interactive software engineering proof of concept developed for professional portfolio demonstration, applied agentic AI engineering, research, and evaluation.
+
+The public repository provides project documentation, visual evidence, engineering methodologies, and development milestones. Proprietary source code, development prompts, context engineering configurations, and private deployment assets are not publicly distributed.
+
+**Proprietary Intellectual Property Notice**
+
+Copyright © 2026 Jon A. Barrett. All rights reserved.
+
+No open-source license or commercial-use permission is granted for proprietary project materials. Unauthorized reproduction, redistribution, modification, or commercial exploitation of copyright-protected materials is prohibited, except as permitted by applicable law or platform terms. Third-party software remains subject to applicable licenses.
+
+---
+
+
 ## 👇 Click on Any Image Below To Watch My Agentic AI Context Engineering YouTube Videos
 
 <table>
