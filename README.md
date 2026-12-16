@@ -217,17 +217,19 @@ Proprietary source code, system prompts, context engineering configurations, and
 
 <img width="3876" height="2318" alt="Agentic AI Agent Arena Interactive 3D Game Development showcasing spacecraft capture, tractor beam mechanics, meteor showers, collision detection, shield impacts, and projectile rendering by Jon A. Barrett" src="https://github.com/user-attachments/assets/cc09f35b-2f83-4278-9a9b-bf57c4378485" />
 
-
+<br><br>
 
 <p align="center">
-  <a href="https://vimeo.com/1255394952">
-    <strong>👇 Click the Image Below to Watch the Agent Arena Interactive 3D Gameplay Demonstration (31 Seconds)</strong>
+  <a href="https://vimeo.com/1255705671">
+    <strong>Click the Image Below to Watch the Agentic AI Agent Arena Interactive 3D Gameplay Demonstration (33 Seconds)</strong>
   </a>
+  <br>
+  👇
 </p>
 
 <p align="center">
-  <a href="https://vimeo.com/1255394952">
-    <img width="65%" alt="Agent Arena Interactive 3D Gameplay Video Demonstration by Jon A. Barrett" src="https://github.com/user-attachments/assets/1455cf9f-d37e-4cc6-b9d0-481ff45c5d9e" />
+  <a href="https://vimeo.com/1255705671">
+    <img width="65%" alt="Agentic AI Agent Arena Interactive 3D Gameplay Video Demonstration by Jon A. Barrett" src="https://github.com/user-attachments/assets/1455cf9f-d37e-4cc6-b9d0-481ff45c5d9e" />
   </a>
 </p>
 
