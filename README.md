@@ -223,7 +223,7 @@ Proprietary source code, system prompts, context engineering configurations, and
   👆
   <br>
   <a href="https://vimeo.com/1255705671">
-    <strong>Click the Image Above or Below to Watch the Agentic AI Agent Arena Interactive 3D Gameplay Demonstration (33 Seconds)</strong>
+    <strong>Click on Either Image: Agentic AI Agent Arena — 3D Gameplay Demo (33 Seconds)</strong>
   </a>
   <br>
   👇
