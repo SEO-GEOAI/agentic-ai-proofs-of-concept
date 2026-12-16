@@ -214,14 +214,16 @@ Proprietary source code, system prompts, context engineering configurations, and
 ## Agentic AI Software Engineering Proof of Concept — Agentic AI Agent Arena: Interactive 3D Game Development 🎮 🕹️ 🚀
 
 **Agentic AI Engineering | AI-Assisted Software Development | 3D Game Development | Autonomous Decision Logic | Finite State Machines (FSM) | Collision Detection | Real-Time 3D Rendering | Particle Systems | Software Development Lifecycle (SDLC) | UX/UI Design | Storyboarding | Human-in-the-Loop (HITL)**
-
+<a href="https://vimeo.com/1255705671">
 <img width="3876" height="2318" alt="Agentic AI Agent Arena Interactive 3D Game Development showcasing spacecraft capture, tractor beam mechanics, meteor showers, collision detection, shield impacts, and projectile rendering by Jon A. Barrett" src="https://github.com/user-attachments/assets/cc09f35b-2f83-4278-9a9b-bf57c4378485" />
-
+</a>
 <br><br>
 
 <p align="center">
+  👆
+  <br>
   <a href="https://vimeo.com/1255705671">
-    <strong>Click the Image Below to Watch the Agentic AI Agent Arena Interactive 3D Gameplay Demonstration (33 Seconds)</strong>
+    <strong>Click the Image Above or Below to Watch the Agentic AI Agent Arena Interactive 3D Gameplay Demonstration (33 Seconds)</strong>
   </a>
   <br>
   👇
