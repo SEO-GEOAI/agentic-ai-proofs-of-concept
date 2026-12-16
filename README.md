@@ -211,11 +211,12 @@ Proprietary source code, system prompts, context engineering configurations, and
 
 
 
-## Agentic AI Software Engineering Proof of Concept — Agent Arena: Interactive 3D Game Development 🎮 🕹️ 🚀
+## Agentic AI Software Engineering Proof of Concept — Agentic AI Agent Arena: Interactive 3D Game Development 🎮 🕹️ 🚀
 
-**Agentic AI Engineering | AI-Assisted Software Development | 3D Game Development | Autonomous Decision Logic | Software Development Lifecycle (SDLC) | UX/UI Design | Storyboarding | Human-in-the-Loop (HITL)**
+**Agentic AI Engineering | AI-Assisted Software Development | 3D Game Development | Autonomous Decision Logic | Finite State Machines (FSM) | Collision Detection | Real-Time 3D Rendering | Particle Systems | Software Development Lifecycle (SDLC) | UX/UI Design | Storyboarding | Human-in-the-Loop (HITL)**
 
-<img width="1968" height="1267" alt="Agent-Arena-Cropped-Comparison-copyright" src="https://github.com/user-attachments/assets/db9ffe1d-58bb-48e1-8a1c-de0537b89d2f" />
+<img width="3876" height="2318" alt="Agentic AI Agent Arena Interactive 3D Game Development showcasing spacecraft capture, tractor beam mechanics, meteor showers, collision detection, shield impacts, and projectile rendering by Jon A. Barrett" src="https://github.com/user-attachments/assets/cc09f35b-2f83-4278-9a9b-bf57c4378485" />
+
 
 
 <p align="center">
@@ -237,17 +238,16 @@ Proprietary source code, system prompts, context engineering configurations, and
 
 **Technology Stack:** HTML5, CSS3, JavaScript, Three.js, WebGL, and Web Audio API
 
-**Project Status:** Functional, interactive proof of concept — December 2026
+**Project Status:** Functional, interactive 3D game development proof of concept featuring autonomous decision logic, independent enemy behavior, tractor beam mechanics, spacecraft capture, meteor showers, collision detection, and real-time 3D rendering — December 2026.
 
-**Current Development Version:** Version 1.0 — Interactive 3D arcade gameplay, coordinated enemy formations, autonomous gameplay logic, and agentic AI software development lifecycle visualization.
-
-**Planned Development Version:** Version 2.0 — Independent enemy behavior, dynamic flight trajectories, formation breakaway algorithms, and enhanced gameplay mechanics.
 
 #### Project Overview
 
-Engineered Agent Arena as an interactive, browser-based 3D arcade application demonstrating agentic AI-assisted software development, autonomous decision logic, real-time 3D rendering, and Human-in-the-Loop (HITL) engineering workflows.
+Engineered Agentic AI Agent Arena as an interactive, browser-based 3D arcade application demonstrating agentic AI-assisted software development, autonomous decision logic, finite state machines (FSM), real-time 3D rendering, and Human-in-the-Loop (HITL) engineering workflows.
 
-The application integrates interactive gameplay with a scripted visualization of the agentic AI software development lifecycle, demonstrating planning, building, simulated testing, debugging, and deployment.
+The application incorporates independent enemy behavior, dynamic flight trajectories, formation breakaway algorithms, tractor beam mechanics, spacecraft capture, meteor showers, meteor fragmentation, collision detection, and dynamic particle effects.
+
+Interactive gameplay is integrated with a scripted visualization of the agentic AI software development lifecycle (SDLC), demonstrating planning, building, simulated testing, debugging, and deployment.
 
 #### Core Software Engineering Capabilities
 
@@ -256,8 +256,14 @@ The application integrates interactive gameplay with a scripted visualization of
 - Dynamic perspective camera and viewport management.
 - Arcade-style Attract Mode featuring automated cinematic camera movement, dynamic 3D perspective transitions, and real-time environment rendering.
 - Autonomous gameplay and rule-based decision algorithms.
-- Collision detection, scoring, and progressive difficulty.
-- Physics-based particle effects and dynamic animations.
+- Finite state machines (FSM) for independent enemy behavior and gameplay state transitions.
+- Dynamic enemy flight trajectories, formation breakaway algorithms, and coordinated attack patterns.
+- Tractor beam mechanics and spacecraft capture logic.
+- Dynamic meteor showers and environmental hazard generation.
+- Meteor fragmentation and projectile interaction mechanics.
+- Spatial collision detection, shield impact visualization, scoring, and progressive difficulty.
+- Event-driven gameplay mechanics and application state transitions.
+- Physics-based particle effects, real-time particle system rendering, and dynamic animations.
 - Real-time, event-driven audio generation using the Web Audio API, featuring projectile firing sounds, explosion effects, and synchronized audiovisual feedback for immersive gameplay.
 - Keyboard, mouse, and touchscreen interaction.
 - Responsive UX/UI design and application state management.
@@ -266,9 +272,9 @@ The application integrates interactive gameplay with a scripted visualization of
 
 #### Interactive Application Modes
 
-**Human-Controlled Gameplay:** Interactive 3D gameplay featuring coordinated enemy formations, progressive difficulty, dynamic audio, and real-time player controls.
+**Human-Controlled Gameplay:** Interactive 3D gameplay featuring independent enemy behavior, coordinated attack patterns, tractor beam mechanics, spacecraft capture, meteor showers, progressive difficulty, dynamic audio, and real-time player controls.
 
-**Autonomous Agent Demonstration:** A scripted, real-time visualization of the software development lifecycle, incorporating autonomous gameplay, simulated testing, debugging, and the transition to human-controlled gameplay.
+**Autonomous Agent Demonstration:** A scripted, real-time visualization of the agentic AI software development lifecycle (SDLC), incorporating rule-based autonomous gameplay, decision logic, simulated testing, debugging, and the transition to human-controlled gameplay.
 
 #### Agentic AI Software Development Methodology
 
@@ -279,25 +285,10 @@ The application integrates interactive gameplay with a scripted visualization of
 - Incremental version development and planned regression testing.
 - Intellectual property protection and controlled deployment planning.
 
-#### Software Development Roadmap
-
-**Version 1.0 — Implemented**
-
-- Interactive 3D arcade environment.
-- Coordinated enemy formations and progressive gameplay difficulty.
-- Rule-based autonomous gameplay algorithms.
-- Interactive software development lifecycle visualization.
-
-**Version 2.0 — Planned Enhancements**
-
-- Independent enemy behavior and formation breakaway algorithms.
-- Dynamic flight trajectories and attack patterns.
-- Enhanced entity state management and collision detection.
-- Human-in-the-Loop (HITL) functional validation and regression testing.
 
 #### Project Status and Intellectual Property Protection
 
-Agent Arena is a privately maintained, interactive software engineering proof of concept developed for professional portfolio demonstration, applied agentic AI engineering, research, and evaluation.
+Agentic AI Agent Arena is a privately maintained, interactive software engineering proof of concept developed for professional portfolio demonstration, applied agentic AI engineering, research, and evaluation.
 
 The public repository provides project documentation, visual evidence, engineering methodologies, and development milestones. Proprietary source code, development prompts, context engineering configurations, and private deployment assets are not publicly distributed.
 
