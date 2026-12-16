@@ -257,14 +257,14 @@ Interactive gameplay is integrated with a scripted visualization of the agentic 
 - Arcade-style Attract Mode featuring automated cinematic camera movement, dynamic 3D perspective transitions, and real-time environment rendering.
 - Autonomous gameplay and rule-based decision algorithms.
 - Finite state machines (FSM) for independent enemy behavior and gameplay state transitions.
-- Dynamic enemy flight trajectories, formation breakaway algorithms, and coordinated attack patterns.
+- Dynamic enemy flight trajectories, formation breakaway algorithms, coordinated 50-enemy formations, concurrent enemy attack behaviors, and time-triggered escalation of enemy dive and projectile attack frequencies.
 - Tractor beam mechanics and spacecraft capture logic.
-- Dynamic meteor showers and environmental hazard generation.
+- Continuous meteor generation, time-triggered meteor showers, variable-intensity environmental hazards, and dynamic obstacle generation.
 - Meteor fragmentation and projectile interaction mechanics.
-- Spatial collision detection, shield impact visualization, scoring, and progressive difficulty.
+- Spatial collision detection, shield impact visualization, real-time scoring, progressive difficulty, and persistent browser-based high-score management with dynamic record tracking and achievement notifications.
 - Event-driven gameplay mechanics and application state transitions.
-- Physics-based particle effects, real-time particle system rendering, and dynamic animations.
-- Real-time, event-driven audio generation using the Web Audio API, featuring projectile firing sounds, explosion effects, and synchronized audiovisual feedback for immersive gameplay.
+- Physics-based particle effects, real-time particle system rendering, dynamic spacecraft thruster trails, movement-responsive particle trajectories, timed particle decay, and dynamic animations.
+- Real-time procedural audio synthesis using the Web Audio API, incorporating proximity-based volume and frequency modulation, event-driven sound generation, state-dependent audio feedback, and synchronized audiovisual effects for projectile firing, explosions, tractor beam activation, spacecraft capture, rescue, and escape.
 - Keyboard, mouse, and touchscreen interaction.
 - Responsive UX/UI design and application state management.
 - Interactive agentic AI software development lifecycle visualization.
