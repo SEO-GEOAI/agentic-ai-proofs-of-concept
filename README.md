@@ -7,16 +7,34 @@ Proofs of concept demonstrating hands-on agentic AI agent engineering, full-stac
 **Full-Stack AI Software Engineering | Agentic AI Orchestration | Interactive 3D Development**<br>
 **Context Engineering | Independent AI-Assisted Software Evaluation | Human-in-the-Loop (HITL)**
 
+<a href="https://vimeo.com/1256284053">
 <img width="1672" height="941" alt="JB Agentic AI Salon Simulation Collage" src="https://github.com/user-attachments/assets/cd011c63-aac3-4a59-9f1e-e18c1ee736ca" />
+</a>
 <p align="center">
   <em>Version 1.2 — Project visualization based on functional application screenshots.</em>
 </p>
+
+<p align="center">
+  👆<br>
+  <a href="https://vimeo.com/1256284053">
+    <strong>📺 Click on Either Image: JB Agentic AI Agent Salon — Version 1.2 Software Video Demonstration</strong>
+  </a><br>
+  👇
+</p>
+
+<p align="center">
+  <a href="https://vimeo.com/1256284053">
+    <img width="65%" alt="JB Agentic AI Agent Salon Version 1.2 Software Video Demonstration" src="https://github.com/user-attachments/assets/b22bbe58-4dbb-4096-92b1-967a44c0aa3f" />
+  </a>
+</p>
+
+
 
 **Developed by:** Jon A. Barrett
 
 **Development Environment:** OpenAI ChatGPT (GPT-6.2), Anthropic Claude, Three.js, JavaScript, HTML, Node.js, Windows, and Google Chrome
 
-**Engineering Methodology:** Human-in-the-Loop, Cross-Platform AI Software Engineering, Independent Testing, Evaluation, and Governance
+**Engineering Methodology:** Human-in-the-Loop, Cross-Platform AI Software Engineering, Independent Testing, Functional Testing, Regression Testing, Fuzz Testing, Evaluation, and Governance
 
 **Project Status:** Version 1.2 independently tested — Version 2.0 development and validation in progress — December 2026
 
