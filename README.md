@@ -2,6 +2,134 @@
 
 Proofs of concept demonstrating hands-on agentic AI agent engineering, full-stack AI software development, conversational AI, real-time voice AI integration, applied machine learning, prompt engineering, context engineering, cybersecurity, and human-in-the-loop (HITL) workflows, supported by documented testing, evaluations, audits, and benchmarking.
 
+## JB Agentic AI Agent Salon — Interactive 3D Business Operations Simulation ✂️ 💅 💳 📅
+
+**Full-Stack AI Software Engineering | Agentic AI Orchestration | Interactive 3D Development**<br>
+**Context Engineering | Independent AI-Assisted Software Evaluation | Human-in-the-Loop (HITL)**
+
+<img width="1672" height="941" alt="JB Agentic AI Salon Simulation Collage" src="https://github.com/user-attachments/assets/cd011c63-aac3-4a59-9f1e-e18c1ee736ca" />
+<p align="center">
+  <em>Version 1.2 — Project visualization based on functional application screenshots.</em>
+</p>
+
+**Developed by:** Jon A. Barrett
+
+**Development Environment:** OpenAI ChatGPT (GPT-6.2), Anthropic Claude, Three.js, JavaScript, HTML, Node.js, Windows, and Google Chrome
+
+**Engineering Methodology:** Human-in-the-Loop, Cross-Platform AI Software Engineering, Independent Testing, Evaluation, and Governance
+
+**Project Status:** Version 1.2 independently tested — Version 2.0 development and validation in progress — December 2026
+
+#### Project Overview
+
+Engineered an interactive 3D agentic AI business operations simulation for a fictional beauty salon, inspired by a real-world conversation with a small business owner regarding credit card payment processing and gift card purchases.
+
+The proof of concept demonstrates how agentic AI orchestration, financial transaction governance, business workflow automation, interactive 3D environments, and Human-in-the-Loop (HITL) oversight can support small business operations.
+
+#### Human-in-the-Loop, Cross-Platform AI Software Engineering
+
+- **OpenAI ChatGPT (GPT-6.2):** Business requirements analysis, context engineering, software architecture evaluation, independent source code review, automated test execution, defect identification, corrective engineering recommendations, and AI governance.
+- **Anthropic Claude:** AI-assisted software implementation, interactive 3D environment development, business logic, automated test development, and iterative defect remediation.
+- **Jon A. Barrett:** Human engineering direction, business requirements, technical decision-making, evaluation oversight, corrective action authorization, and final release authority.
+
+#### Independently Verified Engineering Results — Version 1.2
+
+- 66 of 66 automated tests passed.
+- 100% automated test pass rate.
+- Zero failed automated tests.
+- 2,400 seeded fuzz-testing iterations.
+- 523 operations evaluated during emergency pause testing.
+- Independent test execution through OpenAI ChatGPT using Node.js.
+- Additional engineering deficiencies identified through source code review despite a 100% automated test pass rate.
+
+#### AI Governance and Business Operations
+
+- Autonomous, Manual, and Hybrid Human-in-the-Loop operating modes.
+- Simulated credit card payment processing.
+- Gift card issuance, redemption, and liability reconciliation.
+- Duplicate transaction prevention.
+- Human-governed refund authorization.
+- Scoped agent permissions.
+- Emergency pause functionality.
+- Operational analytics and chronological audit trails.
+
+#### Technology Stack
+
+- **AI-Assisted Software Engineering:** OpenAI ChatGPT (GPT-6.2) and Anthropic Claude.
+- **Programming and Markup Languages:** JavaScript and HTML.
+- **3D Graphics and Rendering:** Three.js and WebGL.
+- **Application Architecture:** Browser-based, event-driven simulation.
+- **Agent Orchestration:** Deterministic, rule-based decision-making and workflow automation.
+- **Software Testing Environment:** Node.js.
+- **Testing Methodologies:** Automated functional testing, regression testing, seeded fuzz testing, and independent source code review.
+- **Development and Validation Environment:** Microsoft Windows and Google Chrome.
+- **AI Governance:** Human-in-the-Loop (HITL), scoped agent permissions, transaction authorization, emergency pause, and audit trails.
+- **Version Control and Technical Documentation:** GitHub.
+
+#### Human-in-the-Loop Software Engineering Lifecycle
+
+1. **Business Requirements Discovery:** Identified small business operational challenges through a real-world conversation with a salon owner regarding credit card payments and gift card purchases.
+2. **Conceptual Design:** Developed visual concepts, business requirements, operational scenarios, and interactive 3D environment specifications.
+3. **Context and Prompt Engineering:** Translated business requirements into structured software engineering instructions and acceptance criteria.
+4. **AI-Assisted Software Implementation:** Utilized Anthropic Claude to develop the interactive 3D environment, business logic, agent orchestration, and operational dashboard.
+5. **Automated Software Testing:** Developed and executed functional, regression, and seeded fuzz tests.
+6. **Independent AI-Assisted Evaluation:** Utilized OpenAI ChatGPT to execute automated tests separately, review source code, identify engineering deficiencies, and recommend corrective actions.
+7. **Iterative Defect Remediation:** Translated evaluation findings into corrective engineering requirements for subsequent development iterations.
+8. **Human Evaluation and Release Governance:** Retained human oversight of business requirements, technical decisions, visual quality, corrective actions, and release authorization.
+9. **Technical Documentation and Demonstration:** Documented engineering methodologies, verified testing results, application screenshots, and software demonstrations.
+
+#### Technical Architecture and Software Engineering
+
+- Self-contained, browser-based interactive 3D application.
+- Three.js and WebGL rendering architecture.
+- JavaScript-based deterministic agent orchestration.
+- Event-driven business workflow automation.
+- Financial transaction state management and reconciliation.
+- Interactive employee and customer character animations.
+- Multiple camera perspectives and interactive environment controls.
+- Operational dashboard and event-driven performance metrics.
+- Offline functionality without external API dependencies.
+- Node.js automated testing, regression testing, and seeded fuzz testing.
+
+#### Interactive Business Challenges
+
+- Simulated $100 gift card purchase and issuance.
+- Declined credit card payment resolution.
+- Partial $40 gift card redemption and outstanding liability reconciliation.
+- Stylist service completion and simulated payment processing.
+- Human-in-the-Loop refund approval or rejection.
+
+#### Independent AI-Assisted Engineering Review and Defect Remediation
+
+OpenAI ChatGPT (GPT-6.2) evaluated the software implementation separately from the Anthropic Claude development process, identifying additional engineering deficiencies and recommending corrective actions despite a 100% automated test pass rate.
+
+Engineering findings incorporated into the Version 2.0 development requirements include:
+
+- Historical audit log timestamp accuracy.
+- Separation of synthetic setup transactions from operational financial metrics.
+- Differentiation between routine manual actions, human approvals, and emergency interventions.
+- Clearer operational distinctions between autonomous, manual, and hybrid operating modes.
+- Enhanced interactive 3D environment, character realism, and user experience.
+- Expanded appointment scheduling and customer journey workflows.
+
+Version 2.0 corrective implementations and additional functionality remain subject to independent validation.
+
+#### Intellectual Property and Source Code Disclosure
+
+This privately maintained proof of concept provides public documentation, visual evidence, engineering methodologies, software testing results, and development milestones.
+
+Proprietary source code, engineering prompts, context configurations, and private development assets are not publicly distributed.
+
+Copyright © 2026 Jon A. Barrett. All rights reserved.
+
+
+
+**Simulation Disclosure:** This proof of concept uses deterministic, rule-based agent orchestration and simulated business transactions. OpenAI ChatGPT and Anthropic Claude contribute to the software engineering and evaluation lifecycle rather than serving as integrated runtime language models.
+
+---
+
+
+
 ## JB Tech Shop — Real-Time Voice Agentic AI Agent
 
 **Full-Stack AI Software Engineering | Conversational AI | Prompt Engineering | Context Engineering | UX Design | Human-in-the-Loop (HITL)**
