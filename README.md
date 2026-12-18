@@ -6,9 +6,22 @@ Supported by documented images and HD Video with functional testing, regression 
 
 ## Google Antigravity — Agentic AI Software Engineering Proof of Concept: JB Agentic AI Agent Engineering Lab — Interactive 3D Enterprise Software Development Lifecycle Simulation (Version 1.1) 💻 🤖
 
-<img width="1517" height="1037" alt="JB-Engineering-Lab-v1 1-Watermarked-Collage " src="https://github.com/user-attachments/assets/2503e43d-0356-4ea5-8db6-d026749611b8" />
+<a href="https://vimeo.com/1256600421">
+  <img width="1517" height="1037" alt="JB-Engineering-Lab-v1-1-Watermarked-Collage" src="https://github.com/user-attachments/assets/2503e43d-0356-4ea5-8db6-d026749611b8" />
+</a>
 <p align="center">
   <em>Version 1.1 — Project visualization based on functional application screenshots.</em>
+</p>
+<h3 align="center">
+  👆<br>
+  🎬 Click on Either Image: JB Agentic AI Agent Engineering Lab — Version 1.1 Software Video Demonstration (45 Seconds)<br>
+  👇
+</h3>
+
+<p align="center">
+  <a href="https://vimeo.com/1256600421">
+    <img width="65%" alt="JB Agentic AI Agent Engineering Lab v1.1 Video Demonstration" src="https://github.com/user-attachments/assets/cd0a171c-061f-402f-91e5-8ec09ed8239a" />
+  </a>
 </p>
 
 **Enterprise SDLC Automation | Multi-Agent Orchestration | Cross-Platform AI Software Engineering**<br>
