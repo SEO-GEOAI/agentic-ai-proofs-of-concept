@@ -24,8 +24,10 @@ Supported by documented images and HD Video with functional testing, regression 
   </a>
 </p>
 
-**Enterprise SDLC Automation | Multi-Agent Orchestration | Cross-Platform AI Software Engineering**<br>
-**Independent Software Testing | Agentic Experience (AX) | UX | Human-in-the-Loop (HITL) Governance**
+<p align="center">
+  <strong>Enterprise SDLC Automation | Multi-Agent Orchestration | Cross-Platform AI Software Engineering</strong><br>
+  <strong>Independent Software Testing | Agentic Experience (AX) | UX | Human-in-the-Loop (HITL) Governance</strong>
+</p>
 
 **Developed by:** Jon A. Barrett
 
