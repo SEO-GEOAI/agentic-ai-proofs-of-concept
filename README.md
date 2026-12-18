@@ -14,7 +14,7 @@ Supported by documented images and HD Video with functional testing, regression 
 </p>
 <h3 align="center">
   👆<br>
-  🎬 Click on Either Image: JB Agentic AI Agent Engineering Lab — Version 1.1 Software Video Demonstration (45 Seconds)<br>
+  🎥 Click on Either Image: JB Agentic AI Agent Engineering Lab — Version 1.1 Software Video Demonstration (45 Seconds)<br>
   👇
 </h3>
 
