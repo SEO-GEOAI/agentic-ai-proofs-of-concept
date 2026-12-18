@@ -1,7 +1,7 @@
 # Jon Barrett: Agentic AI Agent Engineering Proofs of Concept
 
 Proofs of concept demonstrating individual, cross-platform agentic AI software engineering and enterprise business problem-solving using Google Antigravity, Anthropic Claude, Claude Code, Claude Design, and OpenAI ChatGPT.
-Engineering capabilities include full-stack AI software development, multi-agent orchestration, enterprise SDLC automation, interactive 3D simulations, speech-to-speech AI, Retrieval-Augmented Generation (RAG), context engineering, prompt engineering, token governance, cybersecurity, Agentic Experience (AX), UX, and Human-in-the-Loop (HITL) workflows.
+Engineering capabilities include full-stack AI software development, multi-agent orchestration, enterprise SDLC automation, interactive 3D simulations, speech-to-speech AI, Retrieval-Augmented Generation (RAG), context engineering, prompt engineering, DOM manipulation and automation, token governance, cybersecurity, Agentic Experience (AX), UX, and Human-in-the-Loop (HITL) workflows.
 Supported by documented images and HD Video with functional testing, regression testing, seeded fuzz testing, software evaluations, independent audits, and benchmarking.
 
 ## Google Antigravity — Agentic AI Software Engineering Proof of Concept: JB Agentic AI Agent Engineering Lab — Interactive 3D Enterprise Software Development Lifecycle Simulation (Version 1.1) 💻 🤖
@@ -116,6 +116,7 @@ Automated development test results are reported by Google Antigravity. Independe
 
 - AI-Assisted Software Engineering: Google Antigravity and OpenAI ChatGPT (GPT-6.2).
 - Programming and Markup Languages: JavaScript, HTML, and CSS.
+- JavaScript DOM manipulation and UI automation for contextual dialogue bubbles, spatial overlays, dynamic dashboards, notifications, and HITL approval interfaces.
 - 3D Graphics and Rendering: Three.js and WebGL.
 - Software Development and Testing: Node.js.
 - Voice Integration: Web Speech API and browser-native speech synthesis.
@@ -209,6 +210,7 @@ The proof of concept demonstrates how agentic AI orchestration, financial transa
 
 - **AI-Assisted Software Engineering:** OpenAI ChatGPT (GPT-6.2) and Anthropic Claude.
 - **Programming and Markup Languages:** JavaScript and HTML.
+- **DOM Manipulation and UI Automation:** JavaScript-driven payment dashboards, appointment calendars, transaction notifications, audit logs, and HITL approval interfaces.
 - **3D Graphics and Rendering:** Three.js and WebGL.
 - **Application Architecture:** Browser-based, event-driven simulation.
 - **Agent Orchestration:** Deterministic, rule-based decision-making and workflow automation.
@@ -521,6 +523,7 @@ Proprietary source code, system prompts, context engineering configurations, and
 **Development Environment:** AI-assisted software development, Windows, and Google Chrome
 
 **Technology Stack:** HTML5, CSS3, JavaScript, Three.js, WebGL, and Web Audio API
+**DOM Manipulation and UI Automation:** JavaScript-driven real-time gameplay scoreboards, high-score tracking, wave counters, and player status indicators.
 
 **Project Status:** Functional, interactive 3D game development proof of concept featuring autonomous decision logic, independent enemy behavior, tractor beam mechanics, spacecraft capture, meteor showers, collision detection, and real-time 3D rendering — December 2026.
 
@@ -875,7 +878,7 @@ The application features a custom Gemini Brand Assistant sidebar that captures u
 - Structured JSON request and response handling
 - Google Workspace application integration
 - Automated document content generation
-- Dynamic content insertion within Google Docs
+- Document automation and dynamic content insertion within Google Docs using the native Google DocumentApp API
 - Custom sidebar interface development
 - Agent Experience (AX) and User Experience (UX) design
 
