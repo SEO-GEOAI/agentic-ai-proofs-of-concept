@@ -1,6 +1,7 @@
 # Jon Barrett: Agentic AI Agent Engineering Proofs of Concept
 
-Proofs of concept demonstrating individual, cross-platform agentic AI software engineering and enterprise business problem-solving using Google Antigravity, Anthropic Claude, Claude Code, Claude Design, OpenAI Codex Cloud, and OpenAI ChatGPT.
+Proofs of concept demonstrating individual, cross-platform agentic AI software engineering and enterprise business problem-solving using Google Antigravity, Gemini Workspace Agent — Google Apps Script, Anthropic Claude, Claude Code, Claude Design, OpenAI Codex Cloud, OpenAI ChatGPT, and Netlify.
+
 Engineering capabilities include full-stack AI software development, multi-agent orchestration, enterprise SDLC automation, interactive 3D simulations, speech-to-speech AI, Retrieval-Augmented Generation (RAG), context engineering, prompt engineering, DOM manipulation and automation, token governance, cybersecurity, Agentic Experience (AX), UX, and Human-in-the-Loop (HITL) workflows.
 Supported by documented images and HD Video with functional testing, regression testing, seeded fuzz testing, software evaluations, independent audits, and benchmarking.
 
