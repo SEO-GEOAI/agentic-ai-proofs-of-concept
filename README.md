@@ -1,8 +1,48 @@
 # Jon Barrett: Agentic AI Agent Engineering Proofs of Concept
 
-Proofs of concept demonstrating individual, cross-platform agentic AI software engineering and enterprise business problem-solving using Google Antigravity, Anthropic Claude, Claude Code, Claude Design, and OpenAI ChatGPT.
+Proofs of concept demonstrating individual, cross-platform agentic AI software engineering and enterprise business problem-solving using Google Antigravity, Anthropic Claude, Claude Code, Claude Design, OpenAI Codex Cloud, and OpenAI ChatGPT.
 Engineering capabilities include full-stack AI software development, multi-agent orchestration, enterprise SDLC automation, interactive 3D simulations, speech-to-speech AI, Retrieval-Augmented Generation (RAG), context engineering, prompt engineering, DOM manipulation and automation, token governance, cybersecurity, Agentic Experience (AX), UX, and Human-in-the-Loop (HITL) workflows.
 Supported by documented images and HD Video with functional testing, regression testing, seeded fuzz testing, software evaluations, independent audits, and benchmarking.
+
+## Jon Barrett – OpenAI Codex Cloud – Agentic AI Software Engineering Proof of Concept: JB Agentic AI Enterprise Content Engineering Lab – Interactive 3D Enterprise Content Marketing Simulation (Version 1.1) 💻 🤖
+
+**Developed by:** Jon Barrett
+
+**Professional Titles:** Agentic AI Software Engineer & Content Marketing Manager
+
+**Development Environment:** OpenAI Codex Cloud
+
+**Project Status:** Version 1.1 – Functional Proof of Concept – December 2026
+
+### Project Overview
+
+Developed by Jon Barrett using OpenAI Codex Cloud, the JB Agentic AI Enterprise Content Engineering Lab v1.1 is an interactive, real-time 3D enterprise office simulation demonstrating the integration of agentic AI software engineering, enterprise content marketing, specialized multi-agent orchestration, content development, editorial quality assurance, SEO, AEO and GEO strategy, and Human-in-the-Loop (HITL) governance.
+
+### Core Professional Disciplines
+
+- Content Strategy & Engineering
+- Enterprise Technical Copywriting
+- SEO, AEO & GEO Strategy
+- Agentic AI Orchestration
+- Human-in-the-Loop Governance
+
+### Software Engineering Validation
+
+| Validation Category | Reported Results |
+|---|---:|
+| Engine assertions | 3,400 passed |
+| Cinematic assertions | 5,994 passed |
+| Combined assertions | 9,394 passed |
+| Introduction layouts | 10 passed |
+| Closing layouts | 9 passed |
+
+Additional validation included introductory narration synchronization, interactive workflows, saved project history, professional hyperlinks, and indefinite closing-frame retention.
+
+Validation results were reported by OpenAI Codex using automated Chromium browser testing and mobile emulation.
+
+The application utilizes local rule-based agents and fictional enterprise evidence without live LLM dependencies. Physical smartphone audio and recording performance require separate validation.
+
+---
 
 ## Google Antigravity — Agentic AI Software Engineering Proof of Concept: JB Agentic AI Agent Engineering Lab — Interactive 3D Enterprise Software Development Lifecycle Simulation (Version 1.1) 💻 🤖
 
