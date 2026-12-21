@@ -1,11 +1,10 @@
 # Jon Barrett: Agentic AI Agent Engineering Proofs of Concept
 
-Proofs of concept demonstrating individual, cross-platform agentic AI software engineering and enterprise business problem-solving using Google Antigravity, Gemini Workspace Agent — Google Apps Script, Anthropic Claude, Claude Code, Claude Design, OpenAI Codex Cloud, OpenAI ChatGPT, and Netlify.
+Independent, cross-platform agentic AI software engineering proofs of concept addressing enterprise business challenges using Google Antigravity, Gemini Workspace Agent, Google Apps Script, Anthropic Claude, Claude Code, Claude Design, OpenAI Codex Cloud, OpenAI ChatGPT, and Netlify.
 
-Engineering capabilities include full-stack AI software development, multi-agent orchestration, enterprise SDLC automation, interactive 3D simulations, speech-to-speech AI, Retrieval-Augmented Generation (RAG), context engineering, prompt engineering, DOM manipulation and automation, token governance, cybersecurity, Agentic Experience (AX), UX, and Human-in-the-Loop (HITL) workflows.
-Supported by documented images and HD Video with functional testing, regression testing, seeded fuzz testing, software evaluations, independent audits, and benchmarking.
+Engineering capabilities: full-stack development, multi-agent orchestration, enterprise SDLC automation, interactive 3D simulations, speech-to-speech AI, RAG, context and prompt engineering, DOM manipulation, token governance, cybersecurity, AX/UX, and HITL workflows. Documented evidence: images, HD videos, functional and regression testing, seeded fuzz testing, evaluations, audits, and benchmarking.
 
-## Jon Barrett – OpenAI Codex Cloud – Agentic AI Software Engineering Proof of Concept: JB Agentic AI Enterprise Content Engineering Lab – Interactive 3D Enterprise Content Marketing Simulation (Version 1.1) 💻 🤖
+## OpenAI Codex Cloud – JB Agentic AI Enterprise Content Engineering Lab – Interactive 3D Enterprise Content Marketing Simulation (Version 1.1) 💻 🤖
 <a href="https://vimeo.com/1256914540">
   <img width="3880" height="2520" alt="Jon Barrett – JB Enterprise Content Engineering Lab v1.1 Watermarked Collage" src="https://github.com/user-attachments/assets/3a541fc9-afd8-4a8e-a89e-c65b2ece150e" />
 </a>
