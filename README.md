@@ -15,7 +15,7 @@ Supported by documented images and HD Video with functional testing, regression 
 
 <h3 align="center">
   👆<br>
-  📺 Watch the Video – Click on Either Image: JB Agentic AI Enterprise Content Engineering Lab v1.1 (78 Seconds)<br>
+   🎥 Watch the Video – Click on Either Image: JB Agentic AI Enterprise Content Engineering Lab v1.1 (78 Seconds)<br>
   👇
 </h3>
 
@@ -36,6 +36,43 @@ Supported by documented images and HD Video with functional testing, regression 
 ### Project Overview
 
 Developed by Jon Barrett using OpenAI Codex Cloud, the JB Agentic AI Enterprise Content Engineering Lab v1.1 is an interactive, real-time 3D enterprise office simulation demonstrating the integration of agentic AI software engineering, enterprise content marketing, specialized multi-agent orchestration, content development, editorial quality assurance, SEO, AEO and GEO strategy, and Human-in-the-Loop (HITL) governance.
+
+The functional proof of concept demonstrates how enterprise organizations could coordinate specialized agentic AI agents across the content development lifecycle while maintaining human oversight, editorial accountability, content quality, and final publication authorization.
+
+### Enterprise Business Applications
+
+- Enterprise content marketing workflow automation
+- Technical white paper research and development
+- Content strategy and engineering
+- Technical copywriting and content optimization
+- SEO, AEO and GEO content discoverability
+- Editorial quality assurance and deficiency identification
+- Multi-agent task delegation and collaboration
+- Human-in-the-Loop review and authorization
+- Content governance and operational efficiency
+- Time-to-Value (TTV) optimization
+
+### Specialized Agentic AI Agent Roles
+
+- **Research Agent:** Supports enterprise research, evidence gathering, and content development requirements.
+- **Content Engineering Agent:** Develops structured content based on project objectives and research findings.
+- **Discovery Agent:** Evaluates SEO, AEO and GEO content discoverability requirements and identifies deficiencies.
+- **Editorial Quality Assurance Agent:** Evaluates content quality, completeness, and editorial requirements.
+- **Human-in-the-Loop Content Marketing Manager:** Provides oversight, reviews agent recommendations, and maintains final authorization authority.
+
+### Interactive 3D Software Video Demonstration
+
+The 78-second software demonstration showcases a simulated enterprise technical white paper development workflow within an interactive, real-time 3D office environment.
+
+The demonstration incorporates cinematic camera transitions, agent-specific voice narration, visual task progression, specialized multi-agent collaboration, content deficiency identification, SEO, AEO and GEO verification, and simulated Human-in-the-Loop authorization.
+
+🎥 [Watch the 78-second software demonstration on Vimeo](https://vimeo.com/1256914540)
+
+### Enterprise Value Proposition
+
+The proof of concept illustrates how agentic AI software engineering and enterprise content marketing could converge within a coordinated digital workspace to reduce fragmented workflows, improve content development consistency, identify deficiencies earlier, and support measurable operational improvements while maintaining human governance.
+
+The application demonstrates potential enterprise use cases through local rule-based agents and simulated business scenarios rather than live LLM integrations or independently validated enterprise deployments.
 
 ### Core Professional Disciplines
 
