@@ -6,10 +6,25 @@ Engineering capabilities include full-stack AI software development, multi-agent
 Supported by documented images and HD Video with functional testing, regression testing, seeded fuzz testing, software evaluations, independent audits, and benchmarking.
 
 ## Jon Barrett – OpenAI Codex Cloud – Agentic AI Software Engineering Proof of Concept: JB Agentic AI Enterprise Content Engineering Lab – Interactive 3D Enterprise Content Marketing Simulation (Version 1.1) 💻 🤖
-<img width="3880" height="2520" alt="JB-Enterprise-Content-Engineering-Lab-v1 1-Watermarked-Collage" src="https://github.com/user-attachments/assets/3a541fc9-afd8-4a8e-a89e-c65b2ece150e" />
+<a href="https://vimeo.com/1256914540">
+  <img width="3880" height="2520" alt="Jon Barrett – JB Enterprise Content Engineering Lab v1.1 Watermarked Collage" src="https://github.com/user-attachments/assets/3a541fc9-afd8-4a8e-a89e-c65b2ece150e" />
+</a>
 <p align="center">
   <em>Version 1.1 – Project visualization based on functional application screenshots.</em>
 </p>
+
+<h3 align="center">
+  👆<br>
+  📺 Watch the Video – Click on Either Image: JB Agentic AI Enterprise Content Engineering Lab v1.1 (78 Seconds)<br>
+  👇
+</h3>
+
+<p align="center">
+  <a href="https://vimeo.com/1256914540">
+    <img width="65%" alt="Jon Barrett – OpenAI Codex Cloud – JB Agentic AI Enterprise Content Engineering Lab v1.1 Video Demonstration" src="https://github.com/user-attachments/assets/ba9da45c-711f-4337-8433-fc6e8f449e71" />
+  </a>
+</p>
+
 **Developed by:** Jon Barrett
 
 **Professional Titles:** Agentic AI Software Engineer & Content Marketing Manager
