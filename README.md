@@ -4,6 +4,137 @@ Independent, cross-platform agentic AI software engineering proofs of concept ad
 
 Engineering capabilities: full-stack development, multi-agent orchestration, enterprise SDLC automation, interactive 3D simulations, speech-to-speech AI, RAG, context and prompt engineering, DOM manipulation, token governance, cybersecurity, AX/UX, and HITL workflows. Documented evidence: images, HD videos, functional and regression testing, seeded fuzz testing, evaluations, audits, and benchmarking.
 
+
+## OpenAI Codex Cloud — Agentic AI Engineering for Supply Chain and Multimodal Logistics — Interactive 3D Simulation 💻 🚀
+
+<p align="center">
+  <a href="https://youtu.be/24S6ZtN2Jv0">
+    <img width="100%" alt="Jon Barrett — OpenAI Codex Cloud — Agentic AI Engineering for Supply Chain and Multimodal Logistics Interactive 3D Simulation" src="https://img.youtube.com/vi/24S6ZtN2Jv0/maxresdefault.jpg" />
+  </a>
+</p>
+
+<p align="center">
+  <em>Project visualization based on the functional 3D software engineering proof of concept.</em>
+</p>
+
+<h3 align="center">
+  👆<br>
+  📹 Watch the Video — Click on the Image: Agentic AI Engineering for Supply Chain and Multimodal Logistics<br>
+  👇
+</h3>
+
+<p align="center">
+  <a href="https://youtu.be/24S6ZtN2Jv0">Watch the Software Engineering Demonstration on YouTube</a>
+</p>
+
+**Developed by:** Jon Barrett
+
+**Professional Titles:** Agentic AI Software Engineer & Content Marketing Manager
+
+**Development Environment:** OpenAI Codex Cloud
+
+**Project Status:** Functional Proof of Concept — December 2026
+
+**YouTube Video:** https://youtu.be/24S6ZtN2Jv0
+
+### Project Overview
+
+Independently engineered by Jon Barrett using OpenAI Codex Cloud, this interactive 3D agentic AI software engineering proof of concept demonstrates how autonomous software agents, prompt engineering, context engineering, and Human-in-the-Loop (HITL) workflows can support enterprise supply chain operations, multimodal transportation logistics, operational risk mitigation, workforce training, and enterprise decision-making.
+
+The interactive simulation illustrates transportation disruptions, winter weather conditions, cargo transportation, receiving operations, inventory management, financial decision-making, and human authorization workflows within a simulated regional supply chain network.
+
+### Technology Stack and Engineering Competencies
+
+- **AI Software Engineering:** OpenAI Codex Cloud, agentic AI software engineering, prompt engineering, and context engineering.
+- **Autonomous Software Agents:** Rule-based agent behavior, agent coordination, operational workflows, and software state management.
+- **3D Software Engineering:** Interactive 3D simulation, rendering, animation, environmental visualization, and spatial interactions.
+- **Supply Chain Engineering:** Multimodal transportation logistics, cargo transportation, inventory management, receiving operations, and disruption management.
+- **AI Governance:** Human-in-the-Loop (HITL) authorization, operational guardrails, human intervention, and verification records.
+- **Agent Experience and User Experience (AX/UX):** Interactive dashboards, synthesized speech, visual feedback, and workforce training interfaces.
+- **Software Quality Assurance:** Scenario-based evaluation, functional testing, worst-case analysis engineering, and verification workflows.
+
+### Prompt Engineering and Context Engineering
+
+Iterative prompt engineering and context engineering were used to define software requirements, autonomous agent responsibilities, environmental conditions, operational constraints, authorization requirements, and scenario-based evaluation criteria.
+
+Human oversight supported iterative software development, visual inspection, functional evaluation, and refinement of the interactive simulation.
+
+### Human-in-the-Loop (HITL) Workflows
+
+The simulation incorporates human authorization checkpoints to demonstrate the importance of human oversight when autonomous software agents encounter operational disruptions, financial decisions, or predefined authorization requirements.
+
+Key workflows include:
+
+- Autonomous software agent recommendations
+- Human authorization requirements
+- Operational authorization holds
+- Receiving confirmation
+- Financial decision-making
+- Verification records and auditability
+
+### Worst-Case Analysis Engineering
+
+Worst-case analysis engineering explores how simulated transportation disruptions, adverse weather conditions, product spoilage, and operational constraints can affect supply chain operations.
+
+The proof of concept demonstrates how scenario-based evaluation and human intervention can support operational risk identification, software reliability, and enterprise decision-making.
+
+### Software Testing and Evaluation
+
+Documented evaluation scope includes:
+
+| Evaluation Category | Scope |
+|---|---:|
+| Operational disruption scenarios | 10 |
+| Product spoilage assumptions | 3 |
+| Scenario evaluation combinations | 30 |
+| Scored workforce training questions | 12 |
+
+Evaluation coverage includes authorization holds, receiving confirmation, financial calculations, and verification records.
+
+The evaluation figures represent documented proof-of-concept testing and are not independently validated enterprise performance results.
+
+### Interactive Workforce Training
+
+The professional training mode incorporates operational disruption scenarios and scored knowledge assessments to demonstrate potential applications of interactive 3D simulation in workforce development.
+
+Training objectives include:
+
+- Supply chain operational awareness
+- Transportation disruption management
+- Autonomous software agent oversight
+- Human-in-the-Loop (HITL) decision-making
+- Operational risk identification
+- Financial decision-making
+- Scenario-based knowledge assessments
+
+### Potential Enterprise Applications
+
+- Supply chain and logistics operations
+- Multimodal transportation management
+- Enterprise operational risk mitigation
+- Workforce training and development
+- Agentic AI software engineering evaluation
+- Human-in-the-Loop (HITL) governance
+- Interactive enterprise software simulations
+
+### Professional Resources and Video Documentation
+
+- **YouTube:** https://youtu.be/24S6ZtN2Jv0
+- **LinkedIn:** https://www.linkedin.com/in/jon-barrett-129bb9b
+- **Professional Portfolio:** https://barrettrestore.wixsite.com/jonwebsite
+- **Agentic AI Engineering Portfolio Article:** https://barrettrestore.wixsite.com/jonwebsite/post/jon-barrett-s-agentic-ai-engineering-portfolio-on-github
+
+### Intellectual Property Disclaimer
+
+Independent software engineering proof of concept developed by Jon Barrett for demonstration, research, and educational purposes. Enterprise illustrations represent conceptual applications rather than independently validated enterprise deployments.
+
+Third-party trademarks, product names, and software technologies are referenced for identification and educational purposes. No affiliation, sponsorship, or endorsement is implied.
+
+© 2026 Jon Barrett. All rights reserved in original human-authored content and other protectable contributions.
+
+---
+
+
 ## OpenAI Codex Cloud – JB Agentic AI Enterprise Content Engineering Lab – Interactive 3D Enterprise Content Marketing Simulation (Version 1.1) 💻 🤖
 <a href="https://vimeo.com/1256914540">
   <img width="3880" height="2520" alt="Jon Barrett – JB Enterprise Content Engineering Lab v1.1 Watermarked Collage" src="https://github.com/user-attachments/assets/3a541fc9-afd8-4a8e-a89e-c65b2ece150e" />
