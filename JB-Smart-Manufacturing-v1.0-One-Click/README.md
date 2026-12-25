@@ -8,7 +8,15 @@ OpenAI Codex Cloud agentic AI engineering is applied in this publicly deployed, 
 
 **Professional role:** Agentic AI Agent Engineer.
 
-**Development environment:** OpenAI Codex Cloud.
+**Primary application development environment:** OpenAI Codex Cloud.
+
+**AI-assisted architecture, prompt engineering and engineering review:** OpenAI ChatGPT.
+
+**AI-assisted repository integration, documentation, change validation and pull request management:** GitHub Copilot.
+
+**Version control and public application deployment:** GitHub and GitHub Pages.
+
+**Engineering governance:** Human-in-the-Loop (HITL).
 
 **Project status:** Functional engineering proof of concept.
 
@@ -75,7 +83,11 @@ The browser application uses local modules and static assets:
 
 ## 5. Technology Stack and Engineering Competencies
 
-- **Development environment:** OpenAI Codex Cloud.
+- **Primary application development environment:** OpenAI Codex Cloud.
+- **AI-assisted review:** OpenAI ChatGPT for architecture and prompt-engineering review.
+- **Repository integration:** GitHub Copilot for documentation, change validation, and pull request review support.
+- **Version control and deployment:** GitHub and GitHub Pages.
+- **Engineering governance:** Human-in-the-Loop (HITL).
 - **3D engineering:** Local Three.js, WebGL2 rendering, camera control, animation, and visual dashboards.
 - **Application engineering:** JavaScript modules, browser APIs, local state, HTML dialogs, and CSS layouts.
 - **AI engineering:** Transparent specialist coordination, scenario rules, prompt and context design, and HITL workflow modeling.
@@ -101,6 +113,8 @@ Every event carries a sender, recipient, stage, action, data, timestamp, actor, 
 ## 7. Prompt Engineering and Context Engineering
 
 OpenAI Codex Cloud supported iterative requirements definition, implementation, browser testing, evidence review, and documentation. Prompt engineering established the fictional manufacturing scenario, the specialist roles, the sequential workflow, and the required interlocks. Context engineering aligned source modules, browser behavior, validation scripts, audit exports, and generated evidence.
+
+OpenAI ChatGPT supported AI-assisted architecture, prompt-engineering and engineering review for this project. GitHub Copilot supported repository integration, documentation engineering, change validation and pull request management, while the human engineering lead maintained repository authority and HITL governance. GitHub supplied version control and GitHub Pages supplied public static application deployment. GitHub Copilot did not develop the original application or participate in unrelated repository proofs of concept.
 
 The application itself does not send prompts to an external language model. Agent outputs are deterministic JavaScript rules. Current implementation labels make clear which behavior is local rule-based orchestration and which behavior belongs to a simulated reviewer.
 
