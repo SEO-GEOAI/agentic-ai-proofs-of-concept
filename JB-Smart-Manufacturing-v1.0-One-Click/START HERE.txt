@@ -1,0 +1,1 @@
+Extract all files first. Double-click LAUNCH PREVIEW.bat. Requires Python 3. Close the server window when finished. If port 3000 is already occupied, close the other server first.

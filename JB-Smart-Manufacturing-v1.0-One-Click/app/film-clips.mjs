@@ -1,0 +1,32 @@
+export default {
+  "Jon Barrett, Agentic AI Software Engineer and Content Marketing Manager.":
+    "audio/0.mp3",
+  "Monitor the spindle and report any sustained vibration.": "audio/1.mp3",
+  "Three high readings. The spindle is on hold.": "audio/2.mp3",
+  "I recommend diverting work to the reserve cell.": "audio/3.mp3",
+  "I have quarantined the last production batch.": "audio/4.mp3",
+  "One replacement kit is reserved.": "audio/5.mp3",
+  "The simulated isolation checks passed.": "audio/6.mp3",
+  "The maintenance plan is ready for engineering review.": "audio/7.mp3",
+  "I authorize this simulated maintenance plan.": "audio/8.mp3",
+  "Service is complete. Begin the trial cycle.": "audio/9.mp3",
+  "Trial readings and dimensions passed inspection.": "audio/10.mp3",
+  "The line has returned to production.": "audio/11.mp3",
+  "Thank you for watching the demonstration. Explore my agentic AI engineering proofs of concepts on GitHub, visit my professional portfolio, and connect with me on LinkedIn.":
+    "audio/12.mp3",
+  "No kit is available. Request a simulated delivery.": "audio/13.mp3",
+  "The guard signal is open. Keep the line on hold.": "audio/14.mp3",
+  "I have requested a revised production plan.": "audio/15.mp3",
+  "I release the line after trial inspection.": "audio/16.mp3",
+  "I have suspended the simulation.": "audio/17.mp3",
+  "Resume monitoring the production cell.": "audio/18.mp3",
+  "The vibration spike cleared before the alarm limit.": "audio/19.mp3",
+  "The reserve cell is unavailable. Plan a full production stop.":
+    "audio/20.mp3",
+  "Jon Barrett. Manufacturing voice test.": "audio/21.mp3",
+  "Maintenance. Manufacturing voice test.": "audio/22.mp3",
+  "Production. Manufacturing voice test.": "audio/23.mp3",
+  "Quality. Manufacturing voice test.": "audio/24.mp3",
+  "Inventory. Manufacturing voice test.": "audio/25.mp3",
+  "Safety. Manufacturing voice test.": "audio/26.mp3",
+};

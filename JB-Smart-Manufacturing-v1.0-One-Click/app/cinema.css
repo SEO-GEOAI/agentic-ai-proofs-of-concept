@@ -1,0 +1,552 @@
+[hidden] {
+  display: none !important;
+}
+.portrait {
+  width: 46px;
+  height: 46px;
+  display: inline-block;
+  position: relative;
+  overflow: hidden;
+  border-radius: 50%;
+  border: 1px solid #cbdefa88;
+  flex: none;
+  vertical-align: middle;
+  background: #233950;
+}
+.portrait img {
+  position: absolute;
+  width: 162%;
+  height: 162%;
+  object-fit: cover;
+  object-position: center 25%;
+  left: -31%;
+  top: -2%;
+}
+.noPhoto .portrait {
+  display: none;
+}
+#card > .portrait {
+  float: right;
+}
+#card:has(.portrait) h1 {
+  font-size: 23px;
+}
+#profilePhoto .portrait {
+  height: 96px;
+  width: 96px;
+}
+#launcher {
+  display: flex;
+  gap: 4px;
+}
+#launcher button {
+  color: #80f9dd;
+  border-color: #336e70;
+  background: #133438;
+}
+#launcher button:first-child {
+  white-space: nowrap;
+}
+#setup .grid {
+  grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+}
+#setup {
+  width: min(640px, 96vw);
+}
+#setup label {
+  margin: 5px 0;
+}
+#setup input {
+  accent-color: #54ecd1;
+}
+body.film {
+  background: black;
+  --u: min(1vw, 1.77778dvh);
+}
+.film :is(header, nav, footer, aside, #labels, #bubble) {
+  display: none !important;
+}
+.film main {
+  inset: 50% auto auto 50%;
+  transform: translate(-50%, -50%);
+  width: calc(100 * var(--u));
+  height: calc(56.25 * var(--u));
+  overflow: hidden;
+  background: radial-gradient(
+    ellipse at 58% 47%,
+    #476482,
+    #162a42 67%,
+    #091628
+  );
+}
+.film main:after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(
+    #050f20d9,
+    transparent 17%,
+    transparent 78%,
+    #041121db
+  );
+}
+#cinema {
+  position: absolute;
+  inset: 0;
+  z-index: 4;
+  font-size: clamp(12px, 1.14 * var(--u), 23px);
+  pointer-events: none;
+  color: white;
+  line-height: 1.32;
+}
+#cinema .portrait {
+  width: 2.7em;
+  height: 2.7em;
+}
+#cinema b {
+  display: block;
+  font: 650 0.78em/1.35 system-ui;
+  letter-spacing: 0.09em;
+  color: var(--tone, #66f3df);
+}
+#identity,
+#badge,
+#excerpt,
+#caption,
+#quote,
+#summary,
+#filmTools,
+#number {
+  position: absolute;
+}
+#identity {
+  top: 4%;
+  left: 3%;
+  display: flex;
+  gap: 0.7em;
+  align-items: center;
+  text-shadow: 0 1px 6px #061427;
+}
+#identity span {
+  font-weight: 650;
+  font-size: 1.17em;
+}
+#badge {
+  right: 3%;
+  top: 4%;
+  text-align: right;
+  text-shadow: 0 1px 6px #061427;
+  font-size: 0.87em;
+}
+#badge b {
+  color: #ffdc91;
+  font-size: 0.92em;
+}
+#excerpt,
+#quote,
+#caption {
+  background: #081727ed;
+  box-shadow: 0 7px 22px #04122438;
+  border: 1px solid #acc7e04f;
+  border-radius: 0.72em;
+  padding: 0.75em 1em;
+}
+#excerpt {
+  left: 3%;
+  top: 47%;
+  transform: translateY(-50%);
+  width: 22%;
+  border-left: 3px solid var(--tone);
+  animation: enter 0.5s ease-out;
+}
+#excerpt h2 {
+  font-size: 1.23em;
+  line-height: 1.16;
+  margin: 0.36em 0;
+}
+#excerpt p {
+  font-size: 0.9em;
+  margin: 0;
+  color: #deebfa;
+}
+#excerpt small {
+  display: block;
+  font: 500 0.77em/1.4 system-ui;
+  margin-top: 0.65em;
+  color: #c1d7ef;
+}
+#excerpt.book {
+  width: 30%;
+  background: #09182ee8;
+}
+#excerpt.book h2 {
+  font-size: 1.65em;
+}
+#excerpt.book .portrait {
+  width: min(6em, 100px);
+  height: min(6em, 100px);
+  margin-bottom: 0.6em;
+}
+#quote {
+  width: max-content;
+  max-width: 25%;
+  font-size: 1em;
+  border-top: 2px solid var(--tone);
+  transition: opacity 0.2s;
+}
+#quote b {
+  letter-spacing: 0.035em;
+  margin-bottom: 0.24em;
+}
+#caption {
+  bottom: 10%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: max-content;
+  max-width: 78%;
+  font-size: 1.17em;
+  display: flex;
+  align-items: center;
+  gap: 0.65em;
+  text-align: center;
+  padding: 0.54em 1em;
+}
+#caption .portrait {
+  width: 2.15em;
+  height: 2.15em;
+}
+#summary {
+  bottom: 3.6%;
+  left: 3%;
+  right: 3%;
+  font-size: 0.84em;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5em;
+  font-weight: 550;
+  text-shadow: 0 1px 4px #021229;
+}
+#track {
+  position: absolute;
+  bottom: 2%;
+  height: 3px;
+  left: 3%;
+  width: 94%;
+  background: #a6d5f338;
+}
+#track div {
+  background: #61f5db;
+  height: 100%;
+  transition: width 0.7s;
+}
+#filmTools {
+  pointer-events: auto;
+  right: 3%;
+  top: 14%;
+  display: flex;
+  gap: 5px;
+  flex-wrap: wrap;
+  max-width: 85%;
+  justify-content: end;
+  z-index: 10;
+}
+#filmTools button {
+  padding: 7px;
+  font-size: clamp(12px, 1vw, 17px);
+  background: #0b1b30f5;
+}
+#number {
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 5em;
+  font-weight: 700;
+  background: #081728dd;
+  border-radius: 50%;
+  padding: 0.12em 0.48em;
+}
+#cinema.noDash :is(#summary, #track),
+#cinema.noDash #excerpt:not(.book) {
+  display: none;
+}
+#cinema.hideNav .secondary {
+  display: none;
+}
+#cinema[data-key="0"] #identity,
+#cinema[data-key="12"] #identity {
+  visibility: hidden;
+}
+@keyframes enter {
+  from {
+    opacity: 0;
+    translate: -12px 0;
+  }
+}
+@media (max-width: 950px) {
+  #launcher button {
+    font-size: 12px;
+    padding: 7px;
+  }
+  #quote {
+    max-width: 31%;
+    font-size: 12px;
+  }
+  #excerpt {
+    width: 25%;
+    font-size: 12px;
+    padding: 0.58em;
+  }
+  #caption {
+    font-size: 13px;
+  }
+  #summary {
+    font-size: 10px;
+  }
+  #identity {
+    font-size: 11px;
+  }
+  #badge {
+    font-size: 10px;
+  }
+  #excerpt.book {
+    width: 33%;
+  }
+  #excerpt.book h2 {
+    font-size: 1.27em;
+  }
+  #excerpt.book .portrait {
+    width: 4em;
+    height: 4em;
+  }
+}
+@media (max-width: 800px), (max-height: 560px) {
+  #card > .portrait {
+    display: none;
+  }
+  #card:has(.portrait) h1 {
+    font-size: 16px;
+  }
+  #launcher button:first-child {
+    font-size: 0;
+  }
+  #launcher button:first-child:after {
+    content: "▶ Demo";
+    font-size: 12px;
+  }
+  #launcher {
+    gap: 2px;
+  }
+  #full {
+    display: none;
+  }
+  .brand {
+    font-size: 11px;
+  }
+  header {
+    gap: 4px;
+  }
+  #sound {
+    font-size: 0;
+  }
+  #sound:after {
+    content: "♫";
+    font-size: 14px;
+  }
+  #excerpt p {
+    font-size: 11px;
+  }
+  #excerpt h2 {
+    font-size: 13px;
+  }
+  #excerpt.book h2 {
+    font-size: 14px;
+  }
+  #excerpt.book .portrait {
+    height: 42px;
+    width: 42px;
+    margin-bottom: 2px;
+  }
+  #summary span:first-child {
+    display: none;
+  }
+}
+@media (orientation: portrait) {
+  .film main {
+    width: 100vw;
+    height: 100dvh;
+  }
+  #badge {
+    top: 11%;
+    left: 4%;
+    text-align: left;
+  }
+  #identity {
+    left: 4%;
+    font-size: 13px;
+  }
+  #excerpt,
+  #excerpt.book {
+    width: 92%;
+    top: auto;
+    bottom: 23%;
+    left: 4%;
+    transform: none;
+  }
+  #excerpt.book .portrait {
+    float: left;
+    margin: 0 10px 6px 0;
+  }
+  #quote {
+    max-width: 87%;
+  }
+  #caption {
+    bottom: 9%;
+    max-width: 94%;
+    width: 94%;
+  }
+  #summary {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  #filmTools {
+    top: 3%;
+  }
+}
+.film canvas {
+  pointer-events: none;
+}
+#identity,
+#badge {
+  background: #061327a6;
+  padding: 0.4em 0.65em;
+  border-radius: 0.7em;
+}
+#identity {
+  top: 3%;
+}
+#excerpt p,
+#excerpt small {
+  overflow-wrap: anywhere;
+}
+#caption b {
+  letter-spacing: 0.05em;
+}
+#filmStart {
+  font-variant-emoji: text;
+}
+@media (max-width: 600px) {
+  #launcher button {
+    padding: 5px;
+  }
+  #launcher {
+    flex-shrink: 0;
+  }
+  #card:has(.portrait) h1 {
+    font-size: 15px;
+  }
+  .brand {
+    font-size: 10.5px;
+  }
+}
+@media (orientation: portrait) {
+  #identity {
+    top: 2%;
+  }
+  #badge {
+    top: 10%;
+    font-size: 10px;
+  }
+  #excerpt p {
+    display: -webkit-box;
+    -webkit-line-clamp: 4;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+  #excerpt:not(.book) small {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+}
+
+/* Only the final cue occupies the recording stage. */
+#cinema:not([data-key="12"]) #closing,
+#cinema[data-key="12"] > :not(#closing):not(#filmTools),
+.noPhoto #closing img { display:none }
+#cinema[data-key="12"] #filmTools { top:3%; }
+#closing {
+  position:absolute; inset:0; pointer-events:auto; container-type:size;
+  display:grid; grid-template-columns:28% 1fr;grid-template-rows:1fr auto;
+  padding:5% 6% 3%;align-items:center;
+  background:radial-gradient(ellipse at 10% 30%,#104458 0%,transparent 43%),linear-gradient(125deg,#0b2036,#071528 75%);
+  font-family:system-ui,sans-serif; color:#f6fbff;
+  animation:closingFade .65s ease-out;
+}
+@keyframes closingFade {from{opacity:0;transform:translateY(.3%)}}
+#closing .signature{text-align:center;padding-right:3cqw}
+#closing img{display:block;width:min(14cqw,244px);aspect-ratio:1;object-fit:cover;object-position:center 25%;margin:0 auto 1.7cqw;border-radius:50%;outline:2px solid #5af2d2;outline-offset:.42cqw}
+#closing .signName{font-weight:700;font-size:3cqw;letter-spacing:-.04em}
+#closing .signRole{font-weight:550;color:#60f0d4;font-size:1.57cqw}
+#closing .expertise{font-size:1.36cqw;color:#cfdeed;margin-top:1.35cqw;line-height:1.6}
+#closing .invitation{min-width:0;border-left:1px solid #54829a80;padding-left:4.3cqw}
+#closing h2{font-size:4.1cqw;letter-spacing:-.04em;line-height:1.08;margin:0}
+#closing h2 span{color:#5af2d2;display:block}
+#closing p{font-size:1.87cqw;line-height:1.4;color:#d9e7f6;margin:1.45cqw 0 1.8cqw;max-width:49cqw}
+#closing a{display:grid;grid-template-columns:3cqw 1fr;gap:1.3cqw;align-items:center;border-top:1px solid #719bb548;padding:1.02cqw 0;color:white;text-decoration:none;font-size:1.68cqw;line-height:1.4;overflow-wrap:anywhere}
+#closing a:last-child{padding-bottom:0}
+#closing a:hover span,#closing a:focus-visible span{text-decoration:underline;text-underline-offset:.16em}
+#closing .platform{font-size:.91em;font-weight:650;color:#63eed4}
+#closing svg{width:100%;color:#63eed4;fill:#0b2036}
+#closing .credits{grid-column:1/-1;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.45em;border-top:1px solid #719bb548;padding-top:1.1cqw;color:#c3d4e5;font-size:1.01cqw;line-height:1.4}
+#closing .credits div:last-child{color:#a4b8ca;font-size:.89em}
+@media(orientation:portrait){
+ #closing{padding:4dvh 5vw;grid-template-columns:1fr;grid-template-rows:auto 1fr auto}
+ #closing .signature{display:flex;align-items:center;gap:5vw;text-align:left;padding:0}
+ #closing img{width:min(24vw,15dvh);margin:0;outline-offset:3px}
+ #closing .signName{font-size:min(6vw,4dvh)}
+ #closing .signRole{font-size:min(3.9vw,2.5dvh)}
+ #closing .expertise{font-size:min(3.1vw,1.9dvh);line-height:1.3}
+ #closing .invitation{border:none;padding:0}
+ #closing h2{font-size:min(7.6vw,5dvh)}
+ #closing p{font-size:min(4.2vw,2.6dvh);max-width:none;margin:1.6dvh 0}
+ #closing a{grid-template-columns:7vw 1fr;gap:3vw;font-size:min(3.68vw,2.28dvh);padding:1.18dvh 0}
+ #closing .credits{font-size:min(3vw,1.7dvh);padding-top:1.2dvh}
+}
+@media(prefers-reduced-motion:reduce){#closing{animation:none}}
+
+/* Professional identity and ordered disciplines only. */
+#card .dualTitle {display:block;clear:both;font-weight:550;line-height:1.42}
+#cinema #identity b,#cinema #excerpt.book b,#cinema[data-speaker="0"] #quote b {
+  text-transform:none;letter-spacing:.01em;font-size:1em;line-height:1.28
+}
+#cinema #excerpt.book p {display:block;overflow:visible;line-height:1.44}
+#cinema #excerpt.book h2 {font-size:1.36em}
+#closing .signature {padding-right:1.8cqw}
+#closing .signRole {font-size:1.39cqw;line-height:1.35}
+#closing .expertise {font-size:1.28cqw;line-height:1.5;margin-top:1.1cqw}
+@media (orientation:landscape) and (max-height:560px) {
+ #cinema #excerpt.book {width:39%;font-size:clamp(10px,calc(1.8 * var(--u)),13px);top:43%;padding:.65em}
+ #cinema #excerpt.book .portrait {float:left;margin:0 .65em .3em 0;width:3em;height:3em}
+ #cinema #excerpt.book h2 {clear:both;font-size:1.1em}
+ #cinema #excerpt.book p {font-size:1em;line-height:1.26}
+ #cinema #excerpt.book small {display:none}
+ #cinema #identity b {font-size:.94em}
+}
+@media (orientation:portrait) {
+ #closing .signature {padding:0;gap:4vw}
+ #closing .signRole {font-size:min(3.66vw,2.25dvh)}
+ #closing .expertise {font-size:min(3.06vw,1.76dvh);line-height:1.26}
+ #cinema #excerpt.book {bottom:24%;font-size:12px}
+ #cinema #excerpt.book p {line-height:1.32}
+ #cinema #excerpt.book h2 {clear:both;font-size:1.2em}
+ #cinema #identity b {font-size:.94em}
+ #cinema #badge {top:max(11%,78px)}
+}
+@media (orientation:portrait) and (max-height:680px) {
+ #cinema #excerpt.book {bottom:26%;padding:.6em}
+ #cinema #excerpt.book small {display:none}
+ #cinema #excerpt.book p {line-height:1.2}
+}

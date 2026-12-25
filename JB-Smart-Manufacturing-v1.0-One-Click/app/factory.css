@@ -1,0 +1,234 @@
+body {
+  background: #071320;
+}
+header {
+  background: #0b1929;
+}
+#scene {
+  background: radial-gradient(
+    ellipse at 60% 52%,
+    #3b526b 0%,
+    #192e43 49%,
+    #0a1626 83%
+  );
+}
+#scene::before {
+  position: absolute;
+  content: "";
+  inset: 0;
+  background-image:
+    linear-gradient(#91d5ff08 1px, transparent 1px),
+    linear-gradient(90deg, #91d5ff08 1px, transparent 1px);
+  background-size: 36px 36px;
+  pointer-events: none;
+}
+#scene canvas {
+  position: relative;
+}
+#labels button {
+  z-index: 2;
+  letter-spacing: 0.2px;
+  font-size: 11px;
+}
+#plantBadge {
+  position: absolute;
+  right: 24px;
+  top: 22px;
+  font-size: 12px;
+  letter-spacing: 0.4px;
+  z-index: 2;
+  border: 1px solid #6686a458;
+  background: #09192ce6;
+  padding: 8px 13px;
+  border-radius: 22px;
+  color: #d7e4f2;
+}
+#plantBadge i {
+  display: inline-block;
+  height: 7px;
+  width: 7px;
+  background: var(--a);
+  box-shadow: 0 0 9px #5af2d2;
+  border-radius: 50%;
+  margin-right: 5px;
+}
+#plantBadge i.alert {
+  background: #ff7155;
+  box-shadow: 0 0 9px #ff7155;
+}
+.film #plantBadge {
+  display: none;
+}
+#card {
+  width: 302px;
+  max-height: calc(100dvh - 180px);
+  overflow-y: auto;
+  scrollbar-width: thin;
+  background: #0b192bec;
+}
+#card.landing p {
+  margin: 4px 0 16px;
+  color: #b6c9dd;
+  font-size: 13px;
+}
+#card.landing h2 {
+  font-size: 20px;
+  letter-spacing: -0.4px;
+  margin-bottom: 3px;
+}
+#card .row button {
+  font-size: 13px;
+}
+.trace {
+  padding: 12px 0;
+  margin: 10px 0;
+  border-block: 1px solid #314256;
+}
+.trace div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.trace svg {
+  width: 100%;
+  max-height: 110px;
+  display: block;
+  margin: 6px 0;
+}
+.trace small,
+.smallLog {
+  font: 11px system-ui;
+  letter-spacing: 0.3px;
+  color: #a5bed8;
+}
+.trace strong {
+  font: 600 17px system-ui;
+  background: none;
+  padding: 0;
+}
+.baseline .trace {
+  border-bottom: 0;
+  padding-bottom: 0;
+  margin-bottom: 0;
+  margin-top: 18px;
+}
+.smallLog {
+  border-top: 1px solid #314256;
+  margin-top: 13px;
+  padding-top: 10px;
+  font-size: 13px;
+  line-height: 1.48;
+}
+#card.activeRun p {
+  margin: 9px 0;
+  font-size: 13px;
+}
+#bubble {
+  z-index: 5;
+  font-size: 14px;
+}
+#panel section {
+  margin: 0;
+}
+#panel .grid {
+  margin: 15px 0;
+}
+#panel h3 {
+  margin-top: 8px;
+}
+#validation {
+  color: #ffb99e;
+}
+@media (max-width: 800px), (max-height: 560px) {
+  #plantBadge,
+  .baseline,
+  #card.landing h2,
+  #card.landing > small,
+  #card.landing p {
+    display: none;
+  }
+  #card {
+    width: auto;
+    max-height: calc(100dvh - 132px);
+    font-size: 13px;
+  }
+  #card.activeRun {
+    max-height: 41dvh;
+    display: block;
+  }
+  .activeRun .trace svg {
+    height: 40px;
+  }
+  .activeRun .trace {
+    padding: 3px;
+    margin: 4px 0;
+  }
+  .activeRun button.primary {
+    width: 100%;
+    margin: 0;
+  }
+  .activeRun .smallLog {
+    display: none;
+  }
+  #card.landing b {
+    display: block;
+  }
+  #card.landing .dualTitle {
+    font-size: 13px;
+  }
+}
+@media (max-height: 560px) and (orientation: landscape) {
+  #card {
+    width: 258px;
+  }
+  #card.activeRun {
+    max-height: calc(100dvh - 130px);
+  }
+  .activeRun .trace svg,
+  .activeRun .trace div:last-child {
+    display: none;
+  }
+}
+#excerpt .trace {
+  margin: 0.6em 0 0;
+  padding: 0.4em 0 0;
+  border-bottom: none;
+}
+#excerpt .trace small {
+  display: inline;
+  margin: 0;
+  font: 550 0.74em system-ui;
+}
+#excerpt .trace strong {
+  font-size: 0.94em;
+}
+#excerpt .trace svg {
+  margin: 0;
+}
+@media (max-height: 450px), (orientation: portrait) {
+  #excerpt .trace div {
+    display: none;
+  }
+  #excerpt .trace svg {
+    height: 38px;
+  }
+}
+@media (orientation: portrait) and (min-height: 710px) and (max-width: 800px) {
+  #card.landing .baseline {
+    display: block;
+  }
+  #card.landing .baseline .trace {
+    margin-top: 10px;
+    padding-top: 7px;
+  }
+  #card.landing .baseline svg {
+    height: 46px;
+    margin: 2px 0;
+  }
+  #card.landing .baseline .trace div:last-child {
+    display: none;
+  }
+  body:not(.noPhoto) #card.landing > .portrait {
+    display: block;
+  }
+}

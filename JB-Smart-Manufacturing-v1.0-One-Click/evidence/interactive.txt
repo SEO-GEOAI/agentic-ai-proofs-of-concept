@@ -1,0 +1,3 @@
+Detected 1
+Plan ready
+Passed mobile launch, fault, pause, resume, empty approval block, reject, revision, authorization, service, trial, release, downloaded audit, reload and restore

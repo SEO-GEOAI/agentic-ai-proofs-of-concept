@@ -1,0 +1,7 @@
+{
+  checks: 2470,
+  failures: 0,
+  seed: 42017,
+  randomizedRuns: 1000,
+  cinematicRuns: 15
+}
