@@ -150,7 +150,7 @@ The application demonstrates governance patterns but does not provide a certifie
 
 ## 12. Cinematic Launch and Interaction
 
-The root project directory includes a Windows one-click launcher:
+The root project directory includes a Windows one-click local launcher. These instructions run the application on the operator's computer and are not a live hosted demonstration:
 
 1. Extract the complete project directory.
 2. Run `LAUNCH PREVIEW.bat`.
@@ -166,6 +166,23 @@ python3 -m http.server 3000 --bind 127.0.0.1 --directory app
 ```
 
 The cinematic profile uses bundled fallback clips and optional system speech. Device sound and physical mobile hardware require separate field checks. Browser storage is limited to the local browser profile.
+
+### GitHub Pages compatibility and activation
+
+The repository includes a root `index.html` entry point that forwards a GitHub Pages project site to this application, and a root `.nojekyll` marker so GitHub Pages serves the complete static application assets. These files prepare the repository but do not enable Pages or publish a live demonstration. The GitHub Pages API currently reports no configured site; no public application launch URL is available yet.
+
+After these changes are present on the branch to be published, an authorized repository administrator can activate Pages:
+
+1. Open the repository's **Settings** and select **Pages**.
+2. Under **Build and deployment**, choose **Deploy from a branch**.
+3. Select branch `main` and folder `/(root)`, then select **Save**.
+4. Wait for the Pages deployment to finish. GitHub will show the live site URL in Settings → Pages.
+
+When Pages is enabled for this repository, the expected application URL is:
+
+`https://seo-geoai.github.io/agentic-ai-proofs-of-concept/JB-Smart-Manufacturing-v1.0-One-Click/app/`
+
+The expected URL is not currently a verified live launch link. The root Pages URL will forward to the application after the site has been published. No repository deployment settings have been changed as part of this pull request.
 
 ## 13. Software Validation, Evidence and Limitations
 

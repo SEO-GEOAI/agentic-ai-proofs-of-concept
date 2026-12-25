@@ -138,7 +138,7 @@ Third-party trademarks, product names, and software technologies are referenced 
 ## OpenAI Codex Cloud — Agentic AI Engineering for Smart Manufacturing and Digital Twin Technology — Interactive 3D Simulation 💻 🚀
 
 <p align="center">
-  <a href="./JB-Smart-Manufacturing-v1.0-One-Click/app/index.html">
+  <a href="./JB-Smart-Manufacturing-v1.0-One-Click/README.md#12-cinematic-launch-and-interaction">
     <img width="100%" alt="Jon Barrett — OpenAI Codex Cloud — Agentic AI smart manufacturing digital twin interactive 3D simulation" src="./JB-Smart-Manufacturing-v1.0-One-Click/evidence/overview.png" />
   </a>
 </p>
@@ -149,13 +149,13 @@ Third-party trademarks, product names, and software technologies are referenced 
 
 <h3 align="center">
   👆<br>
-  📹 Launch the Interactive 3D Digital Twin and Cinematic Demonstration<br>
+  📖 View Local Application Launch Instructions — Not a Live Demonstration<br>
   👇
 </h3>
 
 <p align="center">
   <a href="./JB-Smart-Manufacturing-v1.0-One-Click/README.md">Read the Technical Engineering Article</a> ·
-  <a href="./JB-Smart-Manufacturing-v1.0-One-Click/app/index.html">Launch the Application Locally</a>
+  <a href="./JB-Smart-Manufacturing-v1.0-One-Click/README.md#12-cinematic-launch-and-interaction">Local Application Launch Instructions (Not a Live Demonstration)</a>
 </p>
 
 **Developed by:** Jon A. Barrett.
@@ -207,8 +207,9 @@ The browser application separates responsibilities:
 ### Launch and Technical Documentation
 
 - [Complete technical article](./JB-Smart-Manufacturing-v1.0-One-Click/README.md)
-- [Application source](./JB-Smart-Manufacturing-v1.0-One-Click/app/)
-- [Windows one-click launch configuration](./JB-Smart-Manufacturing-v1.0-One-Click/LAUNCH%20PREVIEW.bat)
+- [Local application launch instructions — not a live demonstration](./JB-Smart-Manufacturing-v1.0-One-Click/README.md#12-cinematic-launch-and-interaction)
+- [Application source files](./JB-Smart-Manufacturing-v1.0-One-Click/app/)
+- [Windows one-click local launcher](./JB-Smart-Manufacturing-v1.0-One-Click/LAUNCH%20PREVIEW.bat)
 - [Software verification evidence](./JB-Smart-Manufacturing-v1.0-One-Click/evidence/)
 
 Independent proof of concept. Fictional manufacturing data and simulated industrial assets only. The project must not be used for operational, maintenance, or safety decisions.
