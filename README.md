@@ -138,7 +138,7 @@ Third-party trademarks, product names, and software technologies are referenced 
 ## OpenAI Codex Cloud — Agentic AI Engineering for Smart Manufacturing and Digital Twin Technology — Interactive 3D Simulation 💻 🚀
 
 <p align="center">
-  <a href="./JB-Smart-Manufacturing-v1.0-One-Click/README.md#12-cinematic-launch-and-interaction">
+  <a href="https://seo-geoai.github.io/agentic-ai-proofs-of-concept/JB-Smart-Manufacturing-v1.0-One-Click/app/">
     <img width="100%" alt="Jon Barrett — OpenAI Codex Cloud — Agentic AI smart manufacturing digital twin interactive 3D simulation" src="./JB-Smart-Manufacturing-v1.0-One-Click/evidence/overview.png" />
   </a>
 </p>
@@ -149,13 +149,13 @@ Third-party trademarks, product names, and software technologies are referenced 
 
 <h3 align="center">
   👆<br>
-  📖 View Local Application Launch Instructions — Not a Live Demonstration<br>
+  <a href="https://seo-geoai.github.io/agentic-ai-proofs-of-concept/JB-Smart-Manufacturing-v1.0-One-Click/app/">Launch the Live Interactive 3D Digital Twin and Cinematic Demonstration</a><br>
   👇
 </h3>
 
 <p align="center">
   <a href="./JB-Smart-Manufacturing-v1.0-One-Click/README.md">Read the Technical Engineering Article</a> ·
-  <a href="./JB-Smart-Manufacturing-v1.0-One-Click/README.md#12-cinematic-launch-and-interaction">Local Application Launch Instructions (Not a Live Demonstration)</a>
+  <a href="./JB-Smart-Manufacturing-v1.0-One-Click/README.md#12-cinematic-launch-and-interaction">Alternative: Run the Application Locally</a>
 </p>
 
 **Developed by:** Jon A. Barrett.
@@ -168,13 +168,15 @@ Third-party trademarks, product names, and software technologies are referenced 
 
 **Application version:** v1.0.
 
+**Live interactive software demonstration:** [Launch the Smart Manufacturing Digital Twin](https://seo-geoai.github.io/agentic-ai-proofs-of-concept/JB-Smart-Manufacturing-v1.0-One-Click/app/).
+
 **Copyright:** © 2026 Jon Barrett.
 
 ### How Is Agentic AI Used in Smart Manufacturing and Digital Twin Engineering?
 
-OpenAI Codex Cloud agentic AI engineering is demonstrated in this standalone smart manufacturing digital twin as a transparent, local decision-support workflow. Rule-based specialist agents monitor fictional spindle vibration, assess production impact, quarantine a simulated batch, verify inventory and guard state, prepare a maintenance plan, and require explicit operator authorization before service and restart.
+OpenAI Codex Cloud agentic AI engineering is demonstrated in this publicly accessible, browser-based smart manufacturing digital twin as a transparent decision-support workflow. Rule-based specialist agents monitor fictional spindle vibration, assess production impact, quarantine a simulated batch, verify inventory and guard state, prepare a maintenance plan, and require explicit operator authorization before service and restart.
 
-The interactive 3D application combines a WebGL digital twin, deterministic telemetry, local specialist coordination, capacity calculations, audit records, Human-in-the-Loop (HITL) checkpoints, downloadable reports, checkpoint recovery, and an independently governed cinematic tour. The cinematic tour can demonstrate decisions, but separate authorization fields prevent cinematic activity from approving the interactive incident.
+The live interactive 3D application combines a WebGL digital twin, deterministic synthetic telemetry, local specialist coordination, capacity calculations, audit records, Human-in-the-Loop (HITL) checkpoints, downloadable reports, checkpoint recovery, and an independently governed cinematic tour. The cinematic tour can demonstrate decisions, but separate authorization fields prevent cinematic activity from approving the interactive incident. The public deployment serves the software demonstration only; no live industrial equipment, production telemetry, factory controls, or enterprise deployment is connected.
 
 ### Project Overview
 
@@ -206,8 +208,9 @@ The browser application separates responsibilities:
 
 ### Launch and Technical Documentation
 
+- [Launch the Live Interactive 3D Digital Twin and Cinematic Demonstration](https://seo-geoai.github.io/agentic-ai-proofs-of-concept/JB-Smart-Manufacturing-v1.0-One-Click/app/)
 - [Complete technical article](./JB-Smart-Manufacturing-v1.0-One-Click/README.md)
-- [Local application launch instructions — not a live demonstration](./JB-Smart-Manufacturing-v1.0-One-Click/README.md#12-cinematic-launch-and-interaction)
+- [Alternative: run the application locally](./JB-Smart-Manufacturing-v1.0-One-Click/README.md#12-cinematic-launch-and-interaction)
 - [Application source files](./JB-Smart-Manufacturing-v1.0-One-Click/app/)
 - [Windows one-click local launcher](./JB-Smart-Manufacturing-v1.0-One-Click/LAUNCH%20PREVIEW.bat)
 - [Software verification evidence](./JB-Smart-Manufacturing-v1.0-One-Click/evidence/)

@@ -2,7 +2,7 @@
 
 ## How Is Agentic AI Used in Smart Manufacturing and Digital Twin Engineering?
 
-OpenAI Codex Cloud agentic AI engineering is applied in this functional proof of concept to coordinate transparent smart manufacturing workflows with an interactive 3D digital twin. This article documents the implemented architecture, local specialist roles, predictive maintenance simulation, production planning, Human-in-the-Loop authorization, governance boundaries, and software validation evidence.
+OpenAI Codex Cloud agentic AI engineering is applied in this publicly deployed, browser-based smart manufacturing digital twin to coordinate transparent production workflows in an interactive 3D simulation. The live software demonstration provides direct browser access to the cinematic walkthrough and interactive mode. This article documents the implementation, specialist roles, predictive maintenance simulation, production planning, Human-in-the-Loop authorization, governance boundaries, and software validation evidence.
 
 **Developed by:** Jon A. Barrett.
 
@@ -14,23 +14,25 @@ OpenAI Codex Cloud agentic AI engineering is applied in this functional proof of
 
 **Application version:** v1.0.
 
+**Live interactive software demonstration:** [Launch the Live Interactive 3D Digital Twin and Cinematic Demonstration](https://seo-geoai.github.io/agentic-ai-proofs-of-concept/JB-Smart-Manufacturing-v1.0-One-Click/app/).
+
 **Copyright:** © 2026 Jon Barrett.
 
 > [!IMPORTANT]
-> This application uses fictional equipment, synthetic measurements, deterministic rules, and an illustrative 3D model. No source code connects the application to factory controls. Do not use thresholds, maintenance plans, service decisions, or safety checks as plant instructions.
+> The publicly hosted application is a live software demonstration only. It uses fictional equipment, synthetic measurements, deterministic rules, and an illustrative 3D model. No source code connects the application to live industrial equipment, factory controls, or production telemetry, and no enterprise deployment is represented. Do not use thresholds, maintenance plans, service decisions, or safety checks as plant instructions.
 
 ---
 
 ## 1. Project Overview
 
-The standalone application demonstrates a spindle vibration incident in assembly line A. The simulation detects sustained vibration, holds the spindle, quarantines the latest production batch, calculates the impact of a service window, verifies reserve capacity and parts inventory, checks a simulated guard and isolation state, creates a maintenance plan, requires operator approval, runs a trial inspection, and records a separate restart authorization.
+The publicly accessible browser application demonstrates a simulated spindle vibration incident in assembly line A. The simulation detects sustained vibration, holds the spindle, quarantines the latest production batch, calculates the impact of a service window, verifies reserve capacity and parts inventory, checks a simulated guard and isolation state, creates a maintenance plan, requires operator approval, runs a trial inspection, and records a separate restart authorization.
 
 The demonstration has two operational modes:
 
-- **Interactive Mode** provides scenario setup, live telemetry, specialist activity, local planning, reviewer authorization, trial inspection, reports, and restart.
+- **Interactive Mode** provides scenario setup, synthetic telemetry, specialist activity, local planning, reviewer authorization, trial inspection, reports, and restart.
 - **Start Cinematic Demo** presents a narrated, paced tour of the workflow. Cinematic decisions are explicitly marked as simulated and cannot authorize the interactive incident.
 
-The 3D plant remains a visual system of record alongside the deterministic simulation engine. Motion and equipment graphics illustrate activity; production counts and authorization state are computed separately.
+The live 3D application presents a visual system of record alongside the deterministic simulation engine. Motion and equipment graphics illustrate activity; production counts and authorization state are computed separately. “Live” describes the availability of the browser-based software demonstration, not real-time operation of industrial assets or a production environment.
 
 ## 2. What Is Agentic AI in Smart Manufacturing?
 
@@ -150,7 +152,15 @@ The application demonstrates governance patterns but does not provide a certifie
 
 ## 12. Cinematic Launch and Interaction
 
-The root project directory includes a Windows one-click local launcher. These instructions run the application on the operator's computer and are not a live hosted demonstration:
+The application is also available as a public, browser-based software demonstration:
+
+[Launch the Live Interactive 3D Digital Twin and Cinematic Demonstration](https://seo-geoai.github.io/agentic-ai-proofs-of-concept/JB-Smart-Manufacturing-v1.0-One-Click/app/)
+
+The live site hosts the application interface and bundled assets. Interactions use synthetic telemetry and local browser storage; the site does not expose industrial equipment, production telemetry, factory controls, or enterprise services.
+
+### Alternative: run the application locally
+
+The root project directory preserves a Windows one-click local launcher. Use this alternative to serve the same application on the operator's computer:
 
 1. Extract the complete project directory.
 2. Run `LAUNCH PREVIEW.bat`.
@@ -165,24 +175,15 @@ The same browser application can run locally from the command line:
 python3 -m http.server 3000 --bind 127.0.0.1 --directory app
 ```
 
-The cinematic profile uses bundled fallback clips and optional system speech. Device sound and physical mobile hardware require separate field checks. Browser storage is limited to the local browser profile.
+The cinematic profile uses bundled fallback clips and optional system speech. Device sound and physical mobile hardware require separate field checks. Browser storage is limited to the local browser profile. Existing Three.js and audio licensing notices remain in the `app/` directory.
 
-### GitHub Pages compatibility and activation
+### GitHub Pages deployment
 
-The repository includes a root `index.html` entry point that forwards a GitHub Pages project site to this application, and a root `.nojekyll` marker so GitHub Pages serves the complete static application assets. These files prepare the repository but do not enable Pages or publish a live demonstration. The GitHub Pages API currently reports no configured site; no public application launch URL is available yet.
+GitHub Pages is enabled for the repository and serves the static application from the root of the `main` branch. The root `index.html` forwards the repository site to the manufacturing application, and `.nojekyll` allows Pages to publish the complete static assets. The GitHub Pages deployment reports a successful build.
 
-After these changes are present on the branch to be published, an authorized repository administrator can activate Pages:
+The public application entry point is:
 
-1. Open the repository's **Settings** and select **Pages**.
-2. Under **Build and deployment**, choose **Deploy from a branch**.
-3. Select branch `main` and folder `/(root)`, then select **Save**.
-4. Wait for the Pages deployment to finish. GitHub will show the live site URL in Settings → Pages.
-
-When Pages is enabled for this repository, the expected application URL is:
-
-`https://seo-geoai.github.io/agentic-ai-proofs-of-concept/JB-Smart-Manufacturing-v1.0-One-Click/app/`
-
-The expected URL is not currently a verified live launch link. The root Pages URL will forward to the application after the site has been published. No repository deployment settings have been changed as part of this pull request.
+https://seo-geoai.github.io/agentic-ai-proofs-of-concept/JB-Smart-Manufacturing-v1.0-One-Click/app/
 
 ## 13. Software Validation, Evidence and Limitations
 
