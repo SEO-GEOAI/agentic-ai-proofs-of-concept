@@ -1,7 +1,7 @@
 // Public portfolio identity. Workflow permissions and audit identifiers use engine.role.
 export const titleLines = [
-  "Agentic AI Software Engineer &",
-  "Content Marketing Manager",
+  "Agentic AI Agent Engineer",
+  "OpenAI Codex Cloud",
 ];
 export const professionalTitle = titleLines.join(" ");
 export const titleMarkup = titleLines.join("<br>");

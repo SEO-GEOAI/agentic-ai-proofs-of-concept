@@ -135,6 +135,90 @@ Third-party trademarks, product names, and software technologies are referenced 
 ---
 
 
+## OpenAI Codex Cloud — Agentic AI Engineering for Smart Manufacturing and Digital Twin Technology — Interactive 3D Simulation 💻 🚀
+
+<p align="center">
+  <a href="./JB-Smart-Manufacturing-v1.0-One-Click/README.md#12-cinematic-launch-and-interaction">
+    <img width="100%" alt="Jon Barrett — OpenAI Codex Cloud — Agentic AI smart manufacturing digital twin interactive 3D simulation" src="./JB-Smart-Manufacturing-v1.0-One-Click/evidence/overview.png" />
+  </a>
+</p>
+
+<p align="center">
+  <em>Project visualization based on documented functional application screenshots.</em>
+</p>
+
+<h3 align="center">
+  👆<br>
+  📖 View Local Application Launch Instructions — Not a Live Demonstration<br>
+  👇
+</h3>
+
+<p align="center">
+  <a href="./JB-Smart-Manufacturing-v1.0-One-Click/README.md">Read the Technical Engineering Article</a> ·
+  <a href="./JB-Smart-Manufacturing-v1.0-One-Click/README.md#12-cinematic-launch-and-interaction">Local Application Launch Instructions (Not a Live Demonstration)</a>
+</p>
+
+**Developed by:** Jon A. Barrett.
+
+**Professional role:** Agentic AI Agent Engineer.
+
+**Development environment:** OpenAI Codex Cloud.
+
+**Project status:** Functional engineering proof of concept.
+
+**Application version:** v1.0.
+
+**Copyright:** © 2026 Jon Barrett.
+
+### How Is Agentic AI Used in Smart Manufacturing and Digital Twin Engineering?
+
+OpenAI Codex Cloud agentic AI engineering is demonstrated in this standalone smart manufacturing digital twin as a transparent, local decision-support workflow. Rule-based specialist agents monitor fictional spindle vibration, assess production impact, quarantine a simulated batch, verify inventory and guard state, prepare a maintenance plan, and require explicit operator authorization before service and restart.
+
+The interactive 3D application combines a WebGL digital twin, deterministic telemetry, local specialist coordination, capacity calculations, audit records, Human-in-the-Loop (HITL) checkpoints, downloadable reports, checkpoint recovery, and an independently governed cinematic tour. The cinematic tour can demonstrate decisions, but separate authorization fields prevent cinematic activity from approving the interactive incident.
+
+### Project Overview
+
+The functional proof of concept models an assembly line spindle, predictive maintenance workflow, reserve capacity planning, equipment isolation, batch quarantine, service authorization, trial inspection, and line restoration. The implementation uses synthetic measurements and fictional equipment. No machine control, hosted AI service, authenticated approval system, or plant safety system is connected.
+
+The project does not claim predictive accuracy, enterprise availability, or validated maintenance outcomes. Reported figures are deterministic simulation outputs intended for engineering demonstration and workforce evaluation.
+
+### Manufacturing Digital Twin and Agentic AI Engineering
+
+- **Digital twin:** A local 3D model and deterministic operational state representing spindle telemetry, production capacity, batch status, inventory, safety interlocks, and maintenance stages.
+- **Agentic AI engineering:** Five specialist roles coordinate through explicit events and transparent rules; no autonomous deployment is represented.
+- **Predictive maintenance:** Three consecutive spindle readings at or above a configured threshold trigger a hold and investigation.
+- **Production optimization:** The application estimates scheduled units, reserve-cell recovery, projected shortfall, and held production.
+- **Human oversight:** Operator rationale and acknowledgment are required for maintenance authorization and line release.
+- **Software evidence:** Engine tests cover sustained alarms, blockers, revision, authorization, trial inspection, release, 1,000 randomized runs, and 15 cinematic runs.
+
+### Development Architecture
+
+The browser application separates responsibilities:
+
+| Module | Engineering responsibility |
+|---|---|
+| `app/plant.mjs` | Three.js 3D factory, equipment, motion, cameras, and visual state |
+| `app/engine.mjs` | Telemetry rules, agent events, capacity impact, interlocks, and workflow stages |
+| `app/main.mjs` | Controls, local persistence, reports, exports, speech, and view coordination |
+| `app/film-clips.mjs` | Bundled cinematic narration and fallback audio configuration |
+| `test.mjs` | Deterministic and randomized engine validation |
+| `browser.py` and `interactive.py` | Desktop and mobile browser evidence checks |
+
+### Launch and Technical Documentation
+
+- [Complete technical article](./JB-Smart-Manufacturing-v1.0-One-Click/README.md)
+- [Local application launch instructions — not a live demonstration](./JB-Smart-Manufacturing-v1.0-One-Click/README.md#12-cinematic-launch-and-interaction)
+- [Application source files](./JB-Smart-Manufacturing-v1.0-One-Click/app/)
+- [Windows one-click local launcher](./JB-Smart-Manufacturing-v1.0-One-Click/LAUNCH%20PREVIEW.bat)
+- [Software verification evidence](./JB-Smart-Manufacturing-v1.0-One-Click/evidence/)
+
+Independent proof of concept. Fictional manufacturing data and simulated industrial assets only. The project must not be used for operational, maintenance, or safety decisions.
+
+© 2026 Jon A. Barrett. All rights reserved in original human-authored content and other protectable contributions.
+
+---
+
+
 ## OpenAI Codex Cloud – JB Agentic AI Enterprise Content Engineering Lab – Interactive 3D Enterprise Content Marketing Simulation (Version 1.1) 💻 🤖
 <a href="https://vimeo.com/1256914540">
   <img width="3880" height="2520" alt="Jon Barrett – JB Enterprise Content Engineering Lab v1.1 Watermarked Collage" src="https://github.com/user-attachments/assets/3a541fc9-afd8-4a8e-a89e-c65b2ece150e" />
