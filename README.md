@@ -1,6 +1,6 @@
 # Jon Barrett: Agentic AI Agent Engineering Proofs of Concept
 
-Independent, cross-platform agentic AI software engineering proofs of concept addressing enterprise business challenges using Google Antigravity, Gemini Workspace Agent, Google Apps Script, Anthropic Claude, Claude Code, Claude Design, OpenAI Codex Cloud, OpenAI ChatGPT, GitHub Copilot, GitHub, GitHub Pages, and Netlify.
+Independent, cross-platform agentic AI software engineering proofs of concept addressing enterprise business challenges using Google Antigravity, Gemini Workspace Agent, Google Apps Script, Anthropic Claude, Claude Code, Claude Design, OpenAI Codex Cloud, OpenAI ChatGPT, GitHub Copilot, GitHub, GitHub Pages, Lovable, and Netlify.
 
 Engineering capabilities: full-stack development, multi-agent orchestration, enterprise SDLC automation, interactive 3D simulations, speech-to-speech AI, RAG, context and prompt engineering, DOM manipulation, token governance, cybersecurity, AX/UX, and HITL workflows. GitHub Copilot supports repository integration and engineering documentation, while GitHub provides version control and GitHub Pages provides public static application hosting. Documented evidence: images, HD videos, functional and regression testing, seeded fuzz testing, evaluations, audits, and benchmarking.
 
