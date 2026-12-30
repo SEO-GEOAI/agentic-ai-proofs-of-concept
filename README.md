@@ -4,7 +4,7 @@ Independent, cross-platform agentic AI software engineering proofs of concept ad
 
 Engineering capabilities: full-stack development, multi-agent orchestration, enterprise SDLC automation, interactive 3D simulations, speech-to-speech AI, RAG, context and prompt engineering, DOM manipulation, token governance, cybersecurity, AX/UX, and HITL workflows. GitHub Copilot supports repository integration and engineering documentation, while GitHub provides version control and GitHub Pages provides public static application hosting. Documented evidence: images, HD videos, functional and regression testing, seeded fuzz testing, evaluations, audits, and benchmarking.
 
-## OpenAI Codex Cloud — Conversational AI and Agentic AI Agent Engineering — Interactive 3D Evaluation, Benchmarking & Failure Remediation Lab 💻 🤖
+## OpenAI Codex Cloud — Conversational AI and Agentic AI Agent Engineering — Interactive 3D Evaluation, Benchmarking & Failure Remediation Lab 🤖
 <p align="center">
   <a href="https://youtu.be/PN6kB-O5hzU">
     <img width="100%" alt="Jon Barrett — Conversational AI and Agentic AI Agent Engineering — Interactive 3D Evaluation, Benchmarking and Failure Remediation Lab" src="https://github.com/user-attachments/assets/3e9c963e-e385-438b-8074-6a4c2a8f3cd4" />
