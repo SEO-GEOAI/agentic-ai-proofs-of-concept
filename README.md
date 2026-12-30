@@ -4,6 +4,195 @@ Independent, cross-platform agentic AI software engineering proofs of concept ad
 
 Engineering capabilities: full-stack development, multi-agent orchestration, enterprise SDLC automation, interactive 3D simulations, speech-to-speech AI, RAG, context and prompt engineering, DOM manipulation, token governance, cybersecurity, AX/UX, and HITL workflows. GitHub Copilot supports repository integration and engineering documentation, while GitHub provides version control and GitHub Pages provides public static application hosting. Documented evidence: images, HD videos, functional and regression testing, seeded fuzz testing, evaluations, audits, and benchmarking.
 
+## OpenAI Codex Cloud — Conversational AI and Agentic AI Agent Engineering — Interactive 3D Evaluation, Benchmarking & Failure Remediation Lab 💻 🤖
+<p align="center">
+  <a href="https://youtu.be/PN6kB-O5hzU">
+    <img width="100%" alt="Jon Barrett — Conversational AI and Agentic AI Agent Engineering — Interactive 3D Evaluation, Benchmarking and Failure Remediation Lab" src="https://github.com/user-attachments/assets/3e9c963e-e385-438b-8074-6a4c2a8f3cd4" />
+  </a>
+</p>
+
+<p align="center">
+  <em>Live conversational AI agent featuring real-time speech-to-speech interaction within an interactive 3D agentic AI evaluation and benchmarking laboratory. Image Credit: Jon Barrett, 2026.</em>
+</p>
+
+<h3 align="center">
+  👆<br>
+  📺 Watch the Video — Click on the Image: What Happens When Conversational AI Meets Agentic AI Agents?<br>
+  👇
+</h3>
+
+<p align="center">
+  <a href="https://youtu.be/PN6kB-O5hzU">Watch the Software Engineering Demonstration on YouTube</a>
+</p>
+
+**Developed by:** Jon Barrett
+
+**Professional Title:** Agentic AI Agent Software Engineer
+
+**Development Environment:** OpenAI Codex Cloud
+
+**Project Status:** Functional Proof of Concept — December 2026
+
+
+### Project Overview and Business Purpose
+
+Businesses implementing agentic AI agents face challenges involving software reliability, inaccurate decision-making, excessive token consumption, operational failures, cybersecurity risks, software quality assurance and insufficient human oversight.
+
+These challenges can increase operating costs, introduce operational risks, delay enterprise AI adoption and negatively impact Time to Value (TTV).
+
+Independently engineered by Jon Barrett using OpenAI Codex Cloud, this functional agentic AI software engineering proof of concept demonstrates how conversational AI and agentic AI agents can support automated software evaluation, comparative benchmarking, failure diagnosis, corrective remediation, cybersecurity inspection and Human-in-the-Loop (HITL) governance.
+
+The application incorporates real-time speech-to-speech interaction with a live conversational AI digital human agent named Wayne, natural-language voice commands, an interactive 3D multi-agent evaluation laboratory, dynamic performance dashboards and automated executive evidence reporting.
+
+### Technology Stack and Engineering Competencies
+
+- **AI Software Engineering:** OpenAI Codex Cloud, OpenAI ChatGPT, agentic AI software engineering, prompt engineering and context engineering.
+- **Conversational AI:** Live digital human agent integration, speech recognition, synthesized speech and real-time speech-to-speech communication.
+- **Full-Stack Software Engineering:** JavaScript, Node.js, HTML5, CSS and REST APIs.
+- **Multimodal AI Engineering:** Voice interaction, visual feedback, conversational interfaces and dynamic software execution monitoring.
+- **3D Software Engineering:** Interactive laboratory visualization, animation, rendering and simulation.
+- **AI Evaluation Engineering:** Automated benchmarking, regression testing, adversarial challenges, failure diagnosis and corrective remediation.
+- **Cybersecurity Engineering:** Microsoft Defender integration, SHA-256 file integrity verification and controlled download authorization.
+- **AI Governance:** Human-in-the-Loop oversight, authorization controls, operational accountability and audit evidence.
+- **Agent Experience and User Experience (AX/UX):** Interactive dashboards, conversational digital human interfaces and visual performance monitoring.
+- **Software Quality Assurance:** Scenario-based testing, stress testing, verification and regression analysis.
+- **Technical Product Marketing and Go-to-Market (GTM):** Enterprise software demonstrations, technical storytelling and business value communication.
+
+### Conversational AI and Agentic AI Agent Engineering
+
+When conversational AI meets agentic AI agents, real-time human speech and natural-language instructions can initiate autonomous multistep workflows, coordinate specialized software agents, evaluate performance, identify failures and execute corrective actions within defined operational and cybersecurity safeguards.
+
+The conversational AI agent provides a voice-enabled interface through which users can initiate controlled evaluations and request executive reporting while observing software execution within an interactive 3D environment.
+
+### Prompt Engineering and Context Engineering
+
+Iterative prompt engineering and context engineering supported software development, conversational interaction, agent coordination, evaluation requirements and operational safeguards.
+
+The application incorporates context-efficiency benchmarking capabilities designed to investigate unnecessary context consumption while measuring task quality against controlled evaluation scenarios.
+
+### Agentic AI Evaluation, Benchmarking and Failure Remediation
+
+The evaluation laboratory demonstrates how software engineering teams can identify operational failures, evaluate corrective strategies, compare performance and investigate remaining critical failures before considering deployment.
+
+Key evaluation capabilities include:
+
+- Baseline software performance evaluation.
+- Automated failure identification and diagnosis.
+- Corrective remediation assessment.
+- Matched regression testing.
+- Adversarial challenge testing.
+- Comparative candidate benchmarking.
+- Token intelligence and context-efficiency evaluation.
+- Stress testing and operational resilience assessment.
+- Automated executive evidence generation.
+- Historical evaluation evidence and audit logging.
+
+### Software Testing and Evaluation
+<p align="center">
+  <a href="https://youtu.be/PN6kB-O5hzU">
+    <img width="100%" alt="Jon Barrett — Agentic AI Agent Evaluation, Comparative Benchmarking, Failure Remediation and Regression Testing Results" src="https://github.com/user-attachments/assets/d58751a5-ca2f-4008-a13c-42bcf1433678" />
+  </a>
+</p>
+
+<p align="center">
+  <em>Agentic AI agent evaluation results demonstrating baseline performance, failure remediation, matched retesting, adversarial challenge testing and blocked candidate promotion. Image Credit: Jon Barrett, 2026.</em>
+</p>
+
+Selected results from a documented controlled evaluation run:
+
+| Evaluation Category | Documented Results |
+|---|---:|
+| Total local test executions | 774 |
+| Recorded evaluation events | 2,066 |
+| Baseline evaluation | 82.4% |
+| Matched retesting | 100% |
+| Performance improvement | 17.6 percentage points |
+| Corrected failed evaluation traces | 18 |
+| New matched regressions | 0 |
+| Original challenge performance | 91.7% |
+| Original critical challenge failures | 3 |
+| Separate authorization screening checks | 144 |
+| Estimated lexical-unit reduction | 53.9% |
+| Token stress tests passed | 120/120 |
+
+The matched retest corrected 18 failed evaluation traces without introducing new matched regressions. Additional challenge testing identified unresolved critical failures, resulting in blocked candidate promotion.
+
+These results demonstrate the importance of evaluating corrective strategies beyond their original test scenarios.
+
+### Cybersecurity and Human-in-the-Loop (HITL) Governance
+<p align="center">
+  <a href="https://youtu.be/PN6kB-O5hzU">
+    <img width="100%" alt="Jon Barrett — Agentic AI Cybersecurity Inspection, Microsoft Defender Scanning, SHA-256 File Integrity Verification and Human-in-the-Loop Download Authorization" src="https://github.com/user-attachments/assets/d70284f8-13e2-4797-bc48-fd45d79d1d91" />
+  </a>
+</p>
+
+<p align="center">
+  <em>Cybersecurity inspection demonstrating Microsoft Defender scanning, SHA-256 file integrity verification and Human-in-the-Loop (HITL) authorization before executive PDF download. Image Credit: Jon Barrett, 2026.</em>
+</p>
+
+The application incorporates cybersecurity inspection and human authorization requirements for generated executive evidence reports.
+
+Key cybersecurity and governance capabilities include:
+
+- Microsoft Defender file inspection.
+- Restricted document structure verification.
+- File content and permitted file type verification.
+- SHA-256 file integrity verification.
+- Human download authorization.
+- Security inspection receipts.
+- Operational audit logging and accountability.
+
+Automated document generation does not independently authorize document release. Human authorization remains a separate requirement.
+
+### Worst-Case Analysis Engineering
+
+Controlled challenge scenarios investigate software reliability, unauthorized instruction handling, operational failures, corrective strategy limitations and potential regression risks.
+
+The proof of concept demonstrates how unresolved critical failures can prevent candidate promotion even after successful matched retesting.
+
+### Potential Enterprise Applications
+
+- Enterprise AI adoption and implementation assessment.
+- AI agent performance evaluation and benchmarking.
+- Conversational AI and digital human integration.
+- Software quality assurance and failure remediation.
+- Context engineering and resource consumption optimization.
+- Cybersecurity inspection and AI governance.
+- Enterprise operational risk management.
+- Human-in-the-Loop authorization and accountability.
+- Go-to-Market software engineering and product demonstrations.
+- Enterprise workforce training and AI enablement.
+- Technical product marketing and executive decision support.
+
+### Research Integrity and Evaluation Limitations
+
+This independent engineering proof of concept incorporates live conversational AI agent technology, deterministic synthetic evaluation datasets, simulated enterprise workflows and rule-based agent coordination.
+
+Reported benchmark results represent controlled local software evaluations. Repeated deterministic trials do not establish independent statistical validation.
+
+Estimated lexical-unit reductions do not establish actual billed token savings. Live large language model performance, independently validated enterprise outcomes and production deployment readiness remain unverified.
+
+The demonstration does not claim independent third-party validation, realized financial savings or cybersecurity certification.
+
+### Professional Resources and Video Documentation
+
+- **YouTube:** [What Happens When Conversational AI Meets Agentic AI Agents?](https://youtu.be/PN6kB-O5hzU)
+- **GitHub:** [Agentic AI Agent Engineering Proofs of Concept](https://github.com/SEO-GEOAI/agentic-ai-proofs-of-concept)
+- **LinkedIn:** [Jon Barrett](https://www.linkedin.com/in/jon-barrett-129bb9b/)
+- **Professional Portfolio:** [Jon Barrett Professional Portfolio](https://barrettrestore.wixsite.com/jonwebsite)
+- **Google Scholar:** [Research and Publications](https://scholar.google.com/citations?hl=en&user=BcLad_kAAAAJ)
+
+### Intellectual Property Disclaimer
+
+This independent software engineering proof of concept was developed by Jon Barrett for professional portfolio and research demonstration purposes.
+
+The underlying application, proprietary source code, system prompts, evaluation datasets, remediation methodologies, software architecture and implementation documentation remain private and are not included in this public showcase.
+
+Third-party trademarks, product names and software technologies are referenced for identification purposes. No affiliation, sponsorship or endorsement is implied.
+
+© 2026 Jon A. Barrett. All rights reserved in original human-authored content and other protectable contributions.
+
+---
 
 ## OpenAI Codex Cloud — Agentic AI Engineering for Supply Chain and Multimodal Logistics — Interactive 3D Simulation 💻 🚀
 
