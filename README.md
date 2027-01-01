@@ -5,7 +5,78 @@
 Independent, cross-platform agentic AI software engineering proofs of concept addressing enterprise business challenges using Google Antigravity, Gemini Workspace Agent, Google Apps Script, Anthropic Claude, Claude Code, Claude Design, OpenAI Codex Cloud, OpenAI ChatGPT, GitHub Copilot, GitHub, GitHub Pages, Lovable, and Netlify.
 
 Engineering capabilities: full-stack development, multi-agent orchestration, enterprise SDLC automation, interactive 3D simulations, speech-to-speech AI, RAG, context and prompt engineering, DOM manipulation, token governance, cybersecurity, AX/UX, and HITL workflows. GitHub Copilot supports repository integration and engineering documentation, while GitHub provides version control and GitHub Pages provides public static application hosting. Documented evidence: images, HD videos, functional and regression testing, seeded fuzz testing, evaluations, audits, and benchmarking.
+## OpenAI Codex Cloud — Conversational AI and Agentic AI Agent Engineering — Portfolio & Engineering Command Center V7.0
 
+<p align="center">
+  <a href="https://youtu.be/XzQeMNuXqFQ">
+    <img width="100%" alt="Jon Barrett — Agentic AI Portfolio and Engineering Command Center V7.0 — Live Speech-to-Speech Conversational AI Workflow Orchestration" src="JB-Portfolio-V7.0-01-GitHub-Guided-Tour.png" />
+  </a>
+</p>
+
+<p align="center">
+  <em>Live conversational AI agent guiding users through agentic AI software engineering demonstrations. Image Credit: Jon Barrett, 2026.</em>
+</p>
+
+<h3 align="center">
+👆<br>
+🎥 Watch the Video — Click on the Image: How Does a Conversational AI Agent Engineer Agentic AI Workflows?<br>
+👇
+</h3>
+
+<p align="center">
+  <a href="https://youtu.be/XzQeMNuXqFQ">Watch the Software Engineering Demonstration on YouTube</a>
+</p>
+
+**Developed by:** Jon Barrett
+
+**Professional Title:** Agentic AI Agent Software Engineer
+
+**Development Environment:** OpenAI Codex Cloud
+
+**Application:** JB Agentic AI Portfolio & Engineering Command Center V7.0
+
+### Engineering Overview
+
+This independently engineered proof of concept integrates live conversational AI, real-time speech-to-speech communication, multilingual functionality, deterministic workflow orchestration and Human-in-the-Loop (HITL) governance.
+
+### Engineering Capabilities
+
+- Live conversational AI agent named Wayne.
+- Voice-activated multistep agentic AI workflows.
+- Alternative Spanish and French language implementations.
+- Automated navigation across five professional portfolio sources.
+- Interactive 3D simulation and multi-agent engineering portfolio demonstrations.
+- Prompt engineering and context engineering.
+- Dynamic workflow execution monitoring.
+- Timestamped conversation transcripts and downloadable session logs.
+- Microsoft Defender cybersecurity inspection and SHA-256 file integrity verification.
+- Agent Experience (AX) and User Experience (UX) design.
+- Human-in-the-Loop (HITL) authorization.
+
+### Software Testing, Evaluation and Validation
+
+- Seven iterative software development releases.
+- 36 of 36 automated software tests passed.
+- 27 of 27 regression tests passed.
+- 9 of 9 multilingual functionality tests passed.
+- Session testing, stress testing, A/B testing and fuzz testing.
+- Successful completion of all five portfolio source reviews within a 60-second conversational AI sandbox session.
+
+<p align="center">
+  <a href="https://youtu.be/XzQeMNuXqFQ">
+    <img width="100%" alt="Jon Barrett — Successful Agentic AI Workflow Completion — Five of Five Portfolio Sources Reviewed" src="JB-Portfolio-V7.0-05-Social-Proof-Tour-Complete.png" />
+  </a>
+</p>
+
+<p align="center">
+  <em>Successful completion of the five-source agentic AI guided workflow. Image Credit: Jon Barrett, 2026.</em>
+</p>
+
+**Engineering Objective:** Demonstrate intelligent automation, enterprise knowledge navigation, international accessibility, operational efficiency and accelerated Time to Value (TTV).
+
+**Intellectual Property:** Unpublished proprietary source code, implementation methodologies and underlying software engineering assets remain private.
+
+---
 ## OpenAI Codex Cloud — Conversational AI and Agentic AI Agent Engineering — Cybersecurity Incident Response Command Center V4.0 🛡️
 
 <p align="center">
